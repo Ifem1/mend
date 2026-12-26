@@ -1,0 +1,79 @@
+{
+  "release_commit": "6cd910b5a0d39af47fd2f64fbc1e2b8dc4e308ea",
+  "railway_deployment": "ed0a5bed-8e60-4667-aeeb-306d6e6f890a",
+  "app": "https://mend-verification-production.up.railway.app/",
+  "executed_through_public_browser": true,
+  "date": "2026-12-26",
+  "mcp": {
+    "id": "66b6af5c760c4e5b8c5252696a877ea6",
+    "status": "complete",
+    "result": {
+      "decision": "VERIFIED",
+      "reason": "Real MCP SDK migration repaired; all unseen contracts and ledger checks matched.",
+      "mapping": "1111",
+      "verified_cases": 8,
+      "total_cases": 8,
+      "direct_first_heldout": 0,
+      "documented_heldout": 8,
+      "unchanged_heldout": 0,
+      "model_ms": 1126,
+      "elapsed_ms": 32676,
+      "additional_case_passed": 1,
+      "additional_case_total": 1,
+      "patch": {
+        "error field": "is_error",
+        "receipt field": "structured_content",
+        "schema field": "input_schema",
+        "wire serialization": "by_alias",
+        "scope": "verified bounded source patch; manual review required"
+      },
+      "trace_spans": 23
+    },
+    "sha256": "48af3a4a33c559eeb39eeabba855de7cae2a4c1531f31ed779bcba24ffe5468e",
+    "verifier": {
+      "operations": 89,
+      "heldout_passed": 8,
+      "additional_passed": 1,
+      "errors": []
+    },
+    "model": {
+      "provider": "Workers AI",
+      "model": "@cf/meta/llama-3.3-70b-json",
+      "requested_model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "ranked": [
+        "0000",
+        "0001",
+        "0010"
+      ],
+      "model_ms": 1126,
+      "usage": {
+        "prompt_tokens": 1476,
+        "completion_tokens": 16,
+        "total_tokens": 1492,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 42.63836669921875
+      }
+    }
+  },
+  "negative": {
+    "id": "9ab0c2076cb84949bb8682810f84d9b4",
+    "status": "complete",
+    "result": {
+      "decision": "HOLD",
+      "reason": "No candidate met the calibration contract. Nothing is recommended.",
+      "mapping": null,
+      "model_ms": 1230,
+      "elapsed_ms": 3947,
+      "trace_spans": 19
+    },
+    "sha256": "5e16458e312bfcdb03df82292a6a2078d109591ee136d133d416b6a64880e26f",
+    "verifier": {
+      "operations": 32,
+      "heldout_total": 0,
+      "errors": []
+    },
+    "patch_present": false
+  }
+}

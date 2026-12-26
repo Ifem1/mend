@@ -39,6 +39,10 @@ class Handler(BaseHTTPRequestHandler):
         self.send_response(code);self.send_header('Content-Type',typ);self.send_header('Content-Length',str(len(body)));self.send_header('Cache-Control','no-store');self.send_header('X-Content-Type-Options','nosniff');self.send_header('Referrer-Policy','no-referrer');self.send_header('X-Frame-Options','DENY');self.send_header('Permissions-Policy','camera=(), microphone=(), geolocation=()');self.send_header('Content-Security-Policy',"default-src 'self'; style-src 'self'; script-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'");self.end_headers();self.wfile.write(body)
     def do_GET(self):
         path=urlparse(self.path).path
+        if path=='/api/recorded-evidence/mcp':
+            return self.send(200,(ROOT/'evidence'/'hosted-mcp-20261226.zip').read_bytes(),'application/zip')
+        if path=='/api/recorded-evidence/hold':
+            return self.send(200,(ROOT/'evidence'/'hosted-hold-20261226.zip').read_bytes(),'application/zip')
         if path=='/api/developer-kit':
             import io
             buff=io.BytesIO()

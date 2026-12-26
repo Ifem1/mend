@@ -6,4 +6,10 @@
 - `ledger-verification-v3.json`: aggregate 695 graded operations from local checkpoint (includes rejected attempts; not 695 repairs).
 - `trace-live-result.json`: actual local Future AGI FITracer and ALK run summary.
 
-Unzip either MCP or HTTP bundle and run `python verify_bundle.py`. Extract portable bundle and run `python verify_portable.py .`. All operations use authored synthetic business data and disposable state. No hosted or real-user claims.
+Unzip either MCP or HTTP bundle and run `python verify_bundle.py`. Extract portable bundle and run `python verify_portable.py .`. All operations use authored synthetic business data and disposable state. No real-user or real-order claims.
+
+## Hosted public browser runs, December 26
+- `hosted-mcp-20261226.zip`: first AI proposal 0/8, verified 8/8 and an extra duplicate reservation case 1/1; 89 independently checked operations with zero discrepancies.
+- `hosted-verification-20261226.json`: run ID, exact source revision, model/usage, trace count and SHA-256.
+These are recorded hosted results, not current fresh executions.
+- `hosted-hold-20261226.zip`: actual browser run of unrecoverable provider fault, HOLD with no patch; 32 independently reconciled operations, zero discrepancies.
