@@ -13,3 +13,7 @@ Unzip either MCP or HTTP bundle and run `python verify_bundle.py`. Extract porta
 - `hosted-verification-20261226.json`: run ID, exact source revision, model/usage, trace count and SHA-256.
 These are recorded hosted results, not current fresh executions.
 - `hosted-hold-20261226.zip`: actual browser run of unrecoverable provider fault, HOLD with no patch; 32 independently reconciled operations, zero discrepancies.
+
+## Bounded stress verification
+- `stress-results-20261226.json`: exact sample sizes, actual outcomes, limitations, archive SHA-256.
+- `stress-proof-20261226.zip`: hosted evidence (nested ZIP), sanitized concurrency results, local restart evidence, fixture ledger and standalone property verifier, test logs.

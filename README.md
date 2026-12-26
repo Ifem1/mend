@@ -45,3 +45,5 @@ The [evidence directory](evidence/) contains the recorded MCP and HTTP case evid
 On December 26, the hosted browser MCP run verified 8/8 frozen unseen cases and 1/1 additional user case, compared with 0/8 unchanged and 0/8 first AI proposal; the documented manual migration scored 8/8. The standalone verifier reconciled 89 attempted operations with zero discrepancies. See [hosted evidence](evidence/hosted-verification-20261226.json) and [download the recorded proof](evidence/hosted-mcp-20261226.zip).
 
 The separate hosted unrecoverable provider-fault scenario ended **HOLD**, produced no patch, and reconciled 32 operation rows with zero discrepancies ([recorded HOLD evidence](evidence/hosted-hold-20261226.zip)).
+
+**Release stress proof:** [results and reproducible checks](TEST_RESULTS.md) · [recorded stress bundle](evidence/stress-proof-20261226.zip).

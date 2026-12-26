@@ -1,0 +1,61 @@
+{
+  "tested_revision": "b0ba0be0ea7a7841fdf9426c2fb5cd45a90f3153",
+  "hosted_positive": {
+    "run_id": "72a9d98d54044297bcd59c74a93263e9",
+    "result": {
+      "decision": "VERIFIED",
+      "reason": "Real MCP SDK migration repaired; all unseen contracts and ledger checks matched.",
+      "mapping": "1111",
+      "verified_cases": 8,
+      "total_cases": 8,
+      "direct_first_heldout": 0,
+      "documented_heldout": 8,
+      "unchanged_heldout": 0,
+      "model_ms": 966,
+      "elapsed_ms": 15509,
+      "additional_case_passed": 1,
+      "additional_case_total": 1,
+      "patch": {
+        "error field": "is_error",
+        "receipt field": "structured_content",
+        "schema field": "input_schema",
+        "wire serialization": "by_alias",
+        "scope": "verified bounded source patch; manual review required"
+      },
+      "trace_spans": 23
+    },
+    "independent_operations": 89,
+    "independent_errors": 0,
+    "extra_case": {
+      "stock": 37,
+      "requested": 38,
+      "repeat": true,
+      "remaining": 37,
+      "reservations": 0,
+      "calls": 2,
+      "decision": "REJECTED"
+    },
+    "lost_response": true,
+    "refresh_recovery": true
+  },
+  "concurrent": {
+    "base": "https://mend-verification-production.up.railway.app",
+    "clients": 5,
+    "unique_accepted_jobs": 1,
+    "accepted_responses": 3,
+    "blocked_responses": 2,
+    "transport_failures": 0
+  },
+  "hosted_browser_checks": 43,
+  "local_unit_tests": 7,
+  "local_fixture_boundary_cases": 64,
+  "local_case_executions": 128,
+  "local_tool_calls": 192,
+  "local_fixed_passed": 64,
+  "local_unchanged_passed": 0,
+  "local_ledger_discrepancies": 0,
+  "local_restart": "actual process killed immediately after accepted run; resumed as HOLD with no patch; same request reconciled",
+  "local_ui_regression_checks": 9,
+  "archive_sha256": "9694978e674570ccae5245ae4dd52e7110e0e1f177137802db316b81f2f7fd80",
+  "limitations": "Hosted browser automation ran through the cloud QA proxy with a browser CA exception; separate HTTPS checks used the ordinary trusted client. Local boundary matrix tested fixed adapter and unchanged comparator, not 64 new AI repairs. Five simultaneous public start requests used a no-model unchanged control; this is not unbounded load testing. Hosted validation and local UI fix checks are separate."
+}
