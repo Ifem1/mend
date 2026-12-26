@@ -28,4 +28,11 @@ class RemotePolicy(unittest.TestCase):
    with patch.object(r.urllib.request,'urlopen',side_effect=[Response(catalog),Response({**answer,'usage':{'cost':0.001}})]) as u:
     with self.assertRaises(RuntimeError):r.propose_remote(Path(tmp),{},'mcp')
     self.assertEqual(u.call_count,2)
+ def test_workers_failure_is_safe_and_not_retried(self):
+  with tempfile.TemporaryDirectory() as tmp,patch.object(r,'ROOT',Path(tmp)),patch.dict(os.environ,{'MEND_PROVIDER':'workers-ai','MEND_WORKERS_AI_FREE_CONFIRMED':'yes','CF_ACCOUNT_ID':'a'*32,'CF_WORKERS_AI_TOKEN':'FAKE_TEST_SECRET'},clear=True):
+   failures=[(r.urllib.error.HTTPError('https://example.com/private',403,'FAKE_TEST_SECRET',None,None),'HTTP 403'),(r.urllib.error.URLError('FAKE_TEST_SECRET'),'network connection failed')]
+   for failure,expected in failures:
+    with patch.object(r.urllib.request,'urlopen',side_effect=failure) as u:
+     with self.assertRaises(RuntimeError) as ctx:r.propose_remote(Path(tmp),{},'mcp')
+     self.assertIn(expected,str(ctx.exception));self.assertNotIn('FAKE_TEST_SECRET',str(ctx.exception));self.assertNotIn('example.com',str(ctx.exception));u.assert_called_once()
 if __name__=='__main__':unittest.main()

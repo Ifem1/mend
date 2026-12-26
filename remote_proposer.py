@@ -41,7 +41,11 @@ def propose_remote(folder, data, family):
     start=time.monotonic();req=urllib.request.Request(url,data=json.dumps(body).encode(),headers={'Authorization':'Bearer '+token,'Content-Type':'application/json'},method='POST')
     try:
         with urllib.request.urlopen(req,timeout=60) as resp:result=json.load(resp)
-    except (urllib.error.HTTPError,urllib.error.URLError,TimeoutError) as exc:raise RuntimeError('Hosted model could not return a result; no repair recommended') from None
+    except urllib.error.HTTPError as exc:
+        # Only report the numeric provider status; do not expose URLs, headers, or response bodies.
+        raise RuntimeError(f'Hosted model request rejected (HTTP {int(exc.code)}); no repair recommended') from None
+    except (urllib.error.URLError,TimeoutError):
+        raise RuntimeError('Hosted model network connection failed or timed out; no repair recommended') from None
     if provider=='openrouter-free':
         if result.get('model') not in (model,model.removesuffix(':free')):raise RuntimeError('Unexpected model identity; verification held')
         usage=result.get('usage') or {}
