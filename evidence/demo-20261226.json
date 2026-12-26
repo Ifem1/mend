@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-26",
+  "application_revision": "2c4890dfe7fc6b00a05e770c469535817a6ee183",
+  "live_url": "https://mend-verification-production.up.railway.app/",
+  "method": "Actual hosted browser interactions with disposable synthetic data. Read-only request socket failed after positive run; exact completed ID recovered with trusted HTTP client; no repeated submission. Native trace exported locally; no cloud upload.",
+  "mcp": {
+    "id": "e028c3d826084bebbde6e00edba0d606",
+    "release": "M01",
+    "result": {
+      "decision": "VERIFIED",
+      "reason": "Real MCP SDK migration repaired; all unseen contracts and ledger checks matched.",
+      "mapping": "1111",
+      "verified_cases": 8,
+      "total_cases": 8,
+      "direct_first_heldout": 0,
+      "documented_heldout": 8,
+      "unchanged_heldout": 0,
+      "model_ms": 940,
+      "elapsed_ms": 7075,
+      "additional_case_passed": 1,
+      "additional_case_total": 1,
+      "patch": {
+        "error field": "is_error",
+        "receipt field": "structured_content",
+        "schema field": "input_schema",
+        "wire serialization": "by_alias",
+        "scope": "verified bounded source patch; manual review required"
+      },
+      "trace_spans": 23
+    },
+    "verifier": {
+      "decision": "VERIFIED",
+      "operations": 89,
+      "heldout_passed": 8,
+      "heldout_total": 8,
+      "additional_passed": 1,
+      "additional_total": 1,
+      "errors": []
+    },
+    "archive": "demo-mcp-20261226.zip",
+    "sha256": "6087a694c30f8115e3e963e0b200444da36b22390a8216f848117ccf56061043",
+    "custom_case": {
+      "stock": 12,
+      "quantity": 12,
+      "repeat": true
+    }
+  },
+  "hold": {
+    "id": "14a437283c604b188ce177b08583ea78",
+    "release": "R07",
+    "result": {
+      "decision": "HOLD",
+      "reason": "No candidate met the calibration contract. Nothing is recommended.",
+      "mapping": null,
+      "model_ms": 801,
+      "elapsed_ms": 3459,
+      "trace_spans": 19
+    },
+    "verifier": {
+      "decision": "HOLD",
+      "operations": 32,
+      "heldout_passed": 0,
+      "heldout_total": 0,
+      "additional_passed": 0,
+      "additional_total": 0,
+      "errors": []
+    },
+    "archive": "demo-hold-20261226.zip",
+    "sha256": "d1bd238255dc68cf2c7c22d4dd8c8b4155e7f71578158fcbc16bb96d0be97d2c"
+  },
+  "video": {
+    "runtime_seconds": 154,
+    "sha256": "b0fcd15f58e1cc8d4136ed0647c56816ca49154f0c7866c7e7b7947f40b7fe86",
+    "state": "private draft; owner review and publication pending",
+    "scenes": [
+      {
+        "start_seconds": 0,
+        "end_seconds": 12,
+        "title": "A success message can be wrong."
+      },
+      {
+        "start_seconds": 12,
+        "end_seconds": 24,
+        "title": "Meet Mend."
+      },
+      {
+        "start_seconds": 24,
+        "end_seconds": 41,
+        "title": "Run the real integration."
+      },
+      {
+        "start_seconds": 41,
+        "end_seconds": 55,
+        "title": "Don't trust the first answer."
+      },
+      {
+        "start_seconds": 55,
+        "end_seconds": 75,
+        "title": "Future AGI is the verification engine."
+      },
+      {
+        "start_seconds": 75,
+        "end_seconds": 91,
+        "title": "8 of 8 unseen checks verified."
+      },
+      {
+        "start_seconds": 91,
+        "end_seconds": 105,
+        "title": "Two calls. One reservation."
+      },
+      {
+        "start_seconds": 105,
+        "end_seconds": 120,
+        "title": "No safe repair? Hold."
+      },
+      {
+        "start_seconds": 120,
+        "end_seconds": 138,
+        "title": "Evidence you can reproduce."
+      },
+      {
+        "start_seconds": 138,
+        "end_seconds": 154,
+        "title": "Repair only what you can prove."
+      }
+    ]
+  }
+}

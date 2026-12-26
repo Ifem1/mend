@@ -1,15 +1,18 @@
-# Proof-first video draft — record after public release
+# Proof-first demo — rendered Dec 26, 2026
 
-Target 90–110 seconds, subject to verified submission requirements; authentic screen capture, original graphics, no fabricated data. Narration later, with the human voice style the owner prefers if feasible.
+Official [participant guide](https://spaces.geekroom.co.in/images/programs/future-agi-hacks/participant-guide.pdf) requires 2–3 minutes. Rendered private draft: 154 seconds, 1920×1080, 30 FPS H.264/AAC; public posting and submission pending owner approval. Video footage records actual hosted test executions on application revision `2c4890d`; graphic sequences explicitly summarize their raw evidence. Original ambient audio and local Piper LJSpeech narration. Separate SRT.
 
-| Time | Scene | Evidence |
-|--|--|--|
-| 0–9 | “The tool says confirmed. But the warehouse never reserved anything.” Open actual MCP negative result, show expected REJECTED, observed CONFIRMED, ledger 0. | Genuine recorded SDK test; explicitly labeled synthetic business scenario. |
-| 9–20 | Mend brand and cinematic original repair loop; straight into verification lab. | Actual site, no copied templates. |
-| 20–36 | Show calibration rejection, then first model suggestion and native Future AGI optimizer selecting candidate. | Capture actual trace and evaluator results from the same run. Time-compress transparently, do not fake execution. |
-| 36–52 | Verified 8/8 unseen checks with patch, side-by-side unchanged and documented reference. | Real ledger and actual evaluation. Do not exaggerate first AI/model advantage beyond measured comparison. |
-| 52–66 | Enter own synthetic stock + exact quantity, repeat same order; show one reservation, unchanged duplicate balance, extra case passes. | Fresh actual case, independent evidence ZIP. |
-| 66–80 | Unrecoverable provider release holds; no patch. | Actual negative case, not a placeholder animation. |
-| 80–90 | Download reusable developer kit, verified Pydantic example and independent offline verifier. | Actual ZIP and real source; closing: “Repair only what you can prove.” |
+| Time | Scene |
+|---|---|
+| 0–12s | A success message can be wrong. |
+| 12–24s | Meet Mend. |
+| 24–41s | Run the real integration. |
+| 41–55s | Don't trust the first answer. |
+| 55–75s | Future AGI is the verification engine. |
+| 75–91s | 8 of 8 unseen checks verified. |
+| 91–105s | Two calls. One reservation. |
+| 105–120s | No safe repair? Hold. |
+| 120–138s | Evidence you can reproduce. |
+| 138–154s | Repair only what you can prove. |
 
-No customer transactions, adoption, paid model assumptions or unsupported production claims. Public deployment, exact footage and official video limits remain pending; no external posting or submission authorized.
+See [evidence manifest](evidence/demo-20261226.json) for exact run IDs and archive checksums. Positive run 8/8 + 1/1, 89 reconciled records, 23 native trace spans; provider fault HOLD, no patch, 32 reconciled records, 19 native trace spans. The documented manual baseline also passes 8/8. No cloud tracing upload or adoption claim.

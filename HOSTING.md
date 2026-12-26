@@ -20,3 +20,7 @@ The Render deployment required a card authorization despite selecting $0; it was
 A real Qwen 3.8 request accepted the prompt but exhausted even a 1,000-token output budget before returning a JSON object; it was correctly held. An independent request using the exact same authored calibration input against `@cf/meta/llama-3.3-70b-instruct-fp8-fast` returned `ranked` with `finish_reason=stop` and reported model alias `@cf/meta/llama-3.3-70b-json` (1,205 input / 16 output tokens, 35.4114 neurons). The hosted release explicitly permits only this documented request identity and observed JSON-mode alias, rejects unfinished responses, and keeps the 300-token bound. Provider smoke checks are not full application lifecycle runs.
 
 The final model release `6cd910b5a0d39af47fd2f64fbc1e2b8dc4e308ea` successfully completed a public browser-initiated MCP run in 32.676 s. The model took 1.126 s and consumed 42.6384 neurons. Mend verified 8/8 unseen cases plus 1/1 extra, with 89 operation rows and zero independent verifier discrepancies. See `evidence/hosted-verification-20261226.json`. The Railway verified trial uses free credit; no card or paid upgrade was added.
+
+## Current release
+
+Final application revision `2c4890d` passed additional hosted UI/reconciliation verification and video recording. [Evidence](evidence/demo-20261226.json). Earlier pending statements are historical checkpoints, not current deployment status. Railway trial availability is not guaranteed indefinitely; archived evidence and local instructions remain reproducible.

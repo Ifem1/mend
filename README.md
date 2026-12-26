@@ -47,3 +47,5 @@ On December 26, the hosted browser MCP run verified 8/8 frozen unseen cases and 
 The separate hosted unrecoverable provider-fault scenario ended **HOLD**, produced no patch, and reconciled 32 operation rows with zero discrepancies ([recorded HOLD evidence](evidence/hosted-hold-20261226.zip)).
 
 **Release stress proof:** [results and reproducible checks](TEST_RESULTS.md) · [recorded stress bundle](evidence/stress-proof-20261226.zip).
+
+**Final recording evidence (Dec 26):** [MCP and HOLD manifest](evidence/demo-20261226.json) · [judge walkthrough](JUDGES.md) · [submission copy](SUBMISSION.md). Two fresh hosted browser runs recorded for the private 154-second demo; positive 8/8 + 1/1, 89 independently reconciled records, 23 native spans; negative HOLD, no patch, 32 records, 19 native spans. No external publication or customer adoption claimed.

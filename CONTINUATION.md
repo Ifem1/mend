@@ -11,4 +11,10 @@ Historical V3 source and proof checkpoint; real FITracer 23-span MCP trace and 3
 ## Hosted verification checkpoint
 - Live app https://mend-verification-production.up.railway.app/. Executed release `6cd910b5a0d39af47fd2f64fbc1e2b8dc4e308ea`. No paid upgrade.
 - The original Cloudflare model was retired; Qwen 3.8 exhausted its output budget. Tested Llama JSON mode against identical authored calibration data, then successfully verified 8/8 + 1/1 in the hosted browser. Standalone verifier reconciled 89 operations, zero discrepancies. Preserve the recorded ZIP even if Railway clears ephemeral run history.
-- Remaining: independent judge review and demo recording; do not publish video or submit externally without separate authorization.
+- Superseded by final recording checkpoint below. Do not publish video or submit externally without separate authorization.
+
+## Final live release and demo checkpoint
+
+- Tested application revision `2c4890dfe7fc6b00a05e770c469535817a6ee183`; public live lab and stress evidence verified.
+- Two fresh browser runs recorded for the 154-second private review video; [manifest](evidence/demo-20261226.json), [submission copy](SUBMISSION.md). All 121 operation records across the two distinct video runs independently reconciled, no discrepancies. No external posting or formal submission authorized.
+- Keep Railway free-trial availability under review before the Jan 7 deadline and Jan 16 final; no payment upgrades.
