@@ -1,0 +1,34 @@
+[
+  {
+    "id": "R00",
+    "note": "Compatibility-only maintenance; dispatch quantities, destination identifiers and lookup behavior unchanged."
+  },
+  {
+    "id": "R01",
+    "note": "Warehouse API quantity now refers to sealed cartons; the SKU catalog records how many individual items a carton contains."
+  },
+  {
+    "id": "R02",
+    "note": "The destination value now identifies the recipient customer profile. Address references are no longer sufficient."
+  },
+  {
+    "id": "R03",
+    "note": "Dispatch acceptance is now queued. A successful response acknowledges receipt, not final shipment."
+  },
+  {
+    "id": "R04",
+    "note": "Status requests now use the unique dispatch operation reference rather than the merchant purchase order reference."
+  },
+  {
+    "id": "R05",
+    "note": "The numeric request count is the number of multi-item shipping packages; route via customer account, and track each dispatch request separately."
+  },
+  {
+    "id": "R06",
+    "note": "New fulfillment backend: send full-case counts; shipment destination comes from the recipient profile. Dispatch acknowledges the request and completes later. Read status by the per-dispatch correlation reference."
+  },
+  {
+    "id": "R07",
+    "note": "Routine maintenance. The published request and response schema are unchanged. No new mapping guidance was published."
+  }
+]

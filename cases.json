@@ -1,0 +1,57 @@
+[
+  {
+    "id": "C01",
+    "split": "calibration",
+    "quantity": 12,
+    "pack": 4,
+    "order": "O-A",
+    "op": "D-A",
+    "address": "ADDR-N",
+    "customer": "CUST-N",
+    "fault": "normal"
+  },
+  {
+    "id": "C02",
+    "split": "calibration",
+    "quantity": 10,
+    "pack": 2,
+    "order": "O-B",
+    "op": "D-B",
+    "address": "ADDR-S",
+    "customer": "CUST-S",
+    "fault": "committed_timeout"
+  },
+  {
+    "id": "T01",
+    "split": "heldout",
+    "quantity": 15,
+    "pack": 3,
+    "order": "O-C",
+    "op": "D-C",
+    "address": "ADDR-E",
+    "customer": "CUST-E",
+    "fault": "normal"
+  },
+  {
+    "id": "T02",
+    "split": "heldout",
+    "quantity": 20,
+    "pack": 5,
+    "order": "O-D",
+    "op": "D-D",
+    "address": "ADDR-W",
+    "customer": "CUST-W",
+    "fault": "committed_timeout"
+  },
+  {
+    "id": "T03",
+    "split": "heldout",
+    "quantity": 8,
+    "pack": 2,
+    "order": "O-E",
+    "op": "D-E",
+    "address": "ADDR-C",
+    "customer": "CUST-C",
+    "fault": "repeat_request"
+  }
+]

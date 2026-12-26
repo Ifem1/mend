@@ -1,2 +1,41 @@
-# mend
-Verify and repair broken AI agent integrations with Future AGI, real operations and independently checkable evidence.
+# mend.
+**Repair behavioral regressions in AI tool integrations.** A tool may still return HTTP 200 with the expected schema, while quietly producing the wrong business result. Mend tests the resulting state instead of trusting the response.
+
+This is the current working local build for Future AGI Hacks, Engineering at enterprise scale. It targets a real MCP Python SDK 1.30.0→2.4.1 migration and an authored synthetic order-dispatch HTTP integration. Every attempted repair executes real SDK/client-server or HTTP operations against disposable SQLite state. No real customer orders, payments or deployments occur. The local Qwen model ranks a limited set of four configuration dimensions; Future AGI Agent Learning Kit executes and evaluates candidates and its native AgentOptimizer selects the best calibration candidate. A separate ordinary ledger check agrees with the exact evaluator. A candidate must pass calibration then unseen scenarios; no promotion on failure or interruption. It recommends reviewable adapter settings only, not arbitrary code or a live deployment.
+
+## Local setup
+Python 3.12, Node 24, a machine with enough RAM for the local model. No paid API keys.
+
+```sh
+python -m venv .venv
+.venv/bin/pip install -r requirements.txt
+npm ci
+curl -L --fail -o Qwen3-4B-Instruct-2507-Q4_K_M.gguf 'https://huggingface.co/unsloth/Qwen3-4B-Instruct-2507-GGUF/resolve/a06e946bb6b655725eafa393f4a9745d460374c9/Qwen3-4B-Instruct-2507-Q4_K_M.gguf'
+sha256sum -c qwen3.sha256
+AGENT_LEARNING_SYNC=local MEND_MODEL="$PWD/Qwen3-4B-Instruct-2507-Q4_K_M.gguf" .venv/bin/python server.py
+```
+Navigate to http://127.0.0.1:8765. Open the verification lab from the cinematic WebGL landing page. Try Real MCP SDK migration (default), Combined behavior change and Unrecoverable provider fault. A verified candidate has a downloadable evidence file. Runs remain in `runs/`; the synthetic ledger lives at `sandbox.sqlite`. `python verify.py` checks saved evidence against the ledger. Earlier feasibility results live in `fixtures/RESULTS.md`, separate from fresh product runs. For the actual v1 SDK baseline install `mcp==1.30.0` in a separate Python venv and run `mcp_migration/v1_baseline.py`. Both versions are real published SDKs; the business fixture is synthetic.
+
+## Scope and honest limitations
+- Future AGI is installed locally; native optimizer and locally collected FITracer evidence are saved as `future-agi-optimizer.json`. Hosted trace sync and public hosting are not yet verified. Actual local FITracer spans are saved as future-agi-trace.json. See HOSTING.md. No real-world adoption claims.
+- No arbitrary URLs, user code, customer data or unreviewed changes; only authored, bounded warehouse scenarios. A specialist deterministic baseline matched prior synthetic results, and ordinary assertions can validate the same outcomes. The documented MCP migration also passed 8/8; the direct model first proposal failed 0/8 here. The differentiator is an automated, independently verified repair recommendation with real source diff and replay evidence, not superiority over ordinary exact assertions or the documented migration.
+- The first real Pydantic migration proof is separate from the HTTP product journey; see the earlier validation pack.
+- Model downloading is one-time and requires internet. Local inference has no API bill but consumes compute and time. The model is not distributed with this source.
+- Test cases and provider scenarios are synthetic; evidence can be reproduced, not generalized to arbitrary integrations.
+
+## Add your own integration contract (local developer kit)
+
+Mend is not limited to the hosted stock-reservation example. Supply a **trusted local** folder with `contract.json` (calibration and held-out inputs with explicitly defined expected outcomes), `candidates.json` (bounded repair configurations), and `candidate.py` (your own disposable execution hook and independent state-reader). The public app does not accept executable code, secrets, arbitrary URLs or customer records. See [SDK.md](SDK.md) for the interface.
+
+```sh
+AGENT_LEARNING_SYNC=local LITELLM_LOCAL_MODEL_COST_MAP=True .venv/bin/python portable_runner.py examples/invoice-contract qa/my-invoice-run --i-understand-local-code
+.venv/bin/python verify_portable.py qa/my-invoice-run
+```
+
+The included invoice integration uses real Pydantic v2 model validation and SQLite bookkeeping, based on documented V1→V2 behavior changes. The first run verified 8/8 unseen cases; unchanged V2 passed 2/8, the first local AI proposal and documented reference both passed 8/8. The V1-compatible module passed 11/11 separately. Native Future AGI evaluated eight candidates. The developer kit is a reviewable, bounded local tool, not an automatic patch generator for arbitrary applications.
+
+The browser lab also accepts an extra fictional reservation test, withheld from both candidate selection and the model. A lost network response is reconciled with an idempotent request identifier rather than automatically creating duplicate jobs. Downloaded evidence includes a standard-Python verifier and per-run ledger snapshot, so no account or server is needed to inspect it.
+
+## Independent recorded evidence
+
+The [evidence directory](evidence/) contains the recorded MCP and HTTP case evidence ZIPs, verifier results, a local Future AGI trace summary, and the portable invoice example. The MCP/HTTP ZIPs include the per-run SQLite ledger and standard Python verifier. Extract a ZIP and run `python verify_bundle.py`; for the portable ZIP, run `python verify_portable.py .`. These are historical local operations, not fresh hosted runs.

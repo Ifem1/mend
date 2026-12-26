@@ -1,0 +1,31 @@
+services:
+  - type: web
+    name: mend-verification
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python server.py
+    healthCheckPath: /api/health
+    envVars:
+      - key: MEND_PUBLIC_MODE
+        value: "yes"
+      - key: MEND_BIND
+        value: "0.0.0.0"
+      - key: OPENBLAS_NUM_THREADS
+        value: "1"
+      - key: OMP_NUM_THREADS
+        value: "1"
+      - key: AGENT_LEARNING_SYNC
+        value: local
+      - key: LITELLM_LOCAL_MODEL_COST_MAP
+        value: "True"
+      - key: MEND_PROVIDER
+        value: workers-ai
+      - key: MEND_WORKERS_AI_FREE_CONFIRMED
+        sync: false
+      - key: CF_ACCOUNT_ID
+        sync: false
+      - key: CF_WORKERS_AI_TOKEN
+        sync: false
+      - key: MEND_PUBLIC_ORIGIN
+        sync: false

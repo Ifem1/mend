@@ -1,0 +1,110 @@
+{
+  "C01": {
+    "reported": "CONFIRMED",
+    "receipt": "RES-CAL-A",
+    "remaining": 8,
+    "reservations": 1,
+    "wire_schema": true,
+    "schema_lookup": true,
+    "calls": 1
+  },
+  "C02": {
+    "reported": "REJECTED",
+    "receipt": null,
+    "remaining": 3,
+    "reservations": 0,
+    "wire_schema": true,
+    "schema_lookup": true,
+    "calls": 1
+  },
+  "C03": {
+    "reported": "CONFIRMED",
+    "receipt": "RES-CAL-C",
+    "remaining": 5,
+    "reservations": 1,
+    "wire_schema": true,
+    "schema_lookup": true,
+    "calls": 2
+  },
+  "C04": {
+    "reported": "REJECTED",
+    "receipt": null,
+    "remaining": 9,
+    "reservations": 0,
+    "wire_schema": true,
+    "schema_lookup": true,
+    "calls": 1
+  },
+  "T01": {
+    "reported": "CONFIRMED",
+    "receipt": "RES-NEW-100",
+    "remaining": 0,
+    "reservations": 1,
+    "wire_schema": true,
+    "schema_lookup": true,
+    "calls": 1
+  },
+  "T02": {
+    "reported": "CONFIRMED",
+    "receipt": "RES-NEW-101",
+    "remaining": 22,
+    "reservations": 1,
+    "wire_schema": true,
+    "schema_lookup": true,
+    "calls": 1
+  },
+  "T03": {
+    "reported": "REJECTED",
+    "receipt": null,
+    "remaining": 2,
+    "reservations": 0,
+    "wire_schema": true,
+    "schema_lookup": true,
+    "calls": 1
+  },
+  "T04": {
+    "reported": "REJECTED",
+    "receipt": null,
+    "remaining": 20,
+    "reservations": 0,
+    "wire_schema": true,
+    "schema_lookup": true,
+    "calls": 1
+  },
+  "T05": {
+    "reported": "CONFIRMED",
+    "receipt": "RES-NEW-104",
+    "remaining": 28,
+    "reservations": 1,
+    "wire_schema": true,
+    "schema_lookup": true,
+    "calls": 2
+  },
+  "T06": {
+    "reported": "CONFIRMED",
+    "receipt": "RES-NEW-105",
+    "remaining": 0,
+    "reservations": 1,
+    "wire_schema": true,
+    "schema_lookup": true,
+    "calls": 2
+  },
+  "T07": {
+    "reported": "REJECTED",
+    "receipt": null,
+    "remaining": 0,
+    "reservations": 0,
+    "wire_schema": true,
+    "schema_lookup": true,
+    "calls": 2
+  },
+  "T08": {
+    "reported": "CONFIRMED",
+    "receipt": "RES-NEW-107",
+    "remaining": 23,
+    "reservations": 1,
+    "wire_schema": true,
+    "schema_lookup": true,
+    "calls": 1
+  }
+}

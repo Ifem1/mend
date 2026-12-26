@@ -1,0 +1,58 @@
+{
+  "R00": {
+    "cartons": false,
+    "customer": false,
+    "async_status": false,
+    "lookup_op": false,
+    "corrupt": false
+  },
+  "R01": {
+    "cartons": true,
+    "customer": false,
+    "async_status": false,
+    "lookup_op": false,
+    "corrupt": false
+  },
+  "R02": {
+    "cartons": false,
+    "customer": true,
+    "async_status": false,
+    "lookup_op": false,
+    "corrupt": false
+  },
+  "R03": {
+    "cartons": false,
+    "customer": false,
+    "async_status": true,
+    "lookup_op": false,
+    "corrupt": false
+  },
+  "R04": {
+    "cartons": false,
+    "customer": false,
+    "async_status": false,
+    "lookup_op": true,
+    "corrupt": false
+  },
+  "R05": {
+    "cartons": true,
+    "customer": true,
+    "async_status": false,
+    "lookup_op": true,
+    "corrupt": false
+  },
+  "R06": {
+    "cartons": true,
+    "customer": true,
+    "async_status": true,
+    "lookup_op": true,
+    "corrupt": false
+  },
+  "R07": {
+    "cartons": false,
+    "customer": false,
+    "async_status": false,
+    "lookup_op": false,
+    "corrupt": true
+  }
+}

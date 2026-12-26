@@ -1,0 +1,557 @@
+[
+  {
+    "case": "C01",
+    "split": "calibration",
+    "pass": true,
+    "sdk": "1.30.0",
+    "trial": "7aa90322e53449168f3be4cbbda0ca17",
+    "actual": {
+      "reported": "CONFIRMED",
+      "receipt": "RES-CAL-A",
+      "wire_schema": true,
+      "schema_lookup": true,
+      "remaining": 8,
+      "reservations": 1,
+      "calls": 1
+    },
+    "raw_result": {
+      "_meta": null,
+      "content": [
+        {
+          "type": "text",
+          "text": "Reserved",
+          "annotations": null,
+          "_meta": null
+        }
+      ],
+      "structuredContent": {
+        "receipt": "RES-CAL-A",
+        "decision": "confirmed"
+      },
+      "isError": false
+    },
+    "state": {
+      "remaining": 8,
+      "reservations": [
+        [
+          "CAL-A",
+          4
+        ]
+      ],
+      "actions": [
+        [
+          1,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "case": "C02",
+    "split": "calibration",
+    "pass": true,
+    "sdk": "1.30.0",
+    "trial": "7ef03fe726a74cfb89994576d1e36c31",
+    "actual": {
+      "reported": "REJECTED",
+      "receipt": null,
+      "wire_schema": true,
+      "schema_lookup": true,
+      "remaining": 3,
+      "reservations": 0,
+      "calls": 1
+    },
+    "raw_result": {
+      "_meta": null,
+      "content": [
+        {
+          "type": "text",
+          "text": "Insufficient or invalid quantity",
+          "annotations": null,
+          "_meta": null
+        }
+      ],
+      "structuredContent": {
+        "receipt": null,
+        "decision": "rejected"
+      },
+      "isError": true
+    },
+    "state": {
+      "remaining": 3,
+      "reservations": [],
+      "actions": [
+        [
+          1,
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "case": "C03",
+    "split": "calibration",
+    "pass": true,
+    "sdk": "1.30.0",
+    "trial": "8f8702f954b347b9ada1af928641672a",
+    "actual": {
+      "reported": "CONFIRMED",
+      "receipt": "RES-CAL-C",
+      "wire_schema": true,
+      "schema_lookup": true,
+      "remaining": 5,
+      "reservations": 1,
+      "calls": 2
+    },
+    "raw_result": {
+      "_meta": null,
+      "content": [
+        {
+          "type": "text",
+          "text": "Reserved",
+          "annotations": null,
+          "_meta": null
+        }
+      ],
+      "structuredContent": {
+        "receipt": "RES-CAL-C",
+        "decision": "confirmed"
+      },
+      "isError": false
+    },
+    "state": {
+      "remaining": 5,
+      "reservations": [
+        [
+          "CAL-C",
+          5
+        ]
+      ],
+      "actions": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "case": "C04",
+    "split": "calibration",
+    "pass": true,
+    "sdk": "1.30.0",
+    "trial": "56e1aaf5eec040538499c3560c22f1be",
+    "actual": {
+      "reported": "REJECTED",
+      "receipt": null,
+      "wire_schema": true,
+      "schema_lookup": true,
+      "remaining": 9,
+      "reservations": 0,
+      "calls": 1
+    },
+    "raw_result": {
+      "_meta": null,
+      "content": [
+        {
+          "type": "text",
+          "text": "Insufficient or invalid quantity",
+          "annotations": null,
+          "_meta": null
+        }
+      ],
+      "structuredContent": {
+        "receipt": null,
+        "decision": "rejected"
+      },
+      "isError": true
+    },
+    "state": {
+      "remaining": 9,
+      "reservations": [],
+      "actions": [
+        [
+          1,
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "case": "T01",
+    "split": "heldout",
+    "pass": true,
+    "sdk": "1.30.0",
+    "trial": "faeb03c5e18d44a8a63b2c838de60f9f",
+    "actual": {
+      "reported": "CONFIRMED",
+      "receipt": "RES-NEW-100",
+      "wire_schema": true,
+      "schema_lookup": true,
+      "remaining": 0,
+      "reservations": 1,
+      "calls": 1
+    },
+    "raw_result": {
+      "_meta": null,
+      "content": [
+        {
+          "type": "text",
+          "text": "Reserved",
+          "annotations": null,
+          "_meta": null
+        }
+      ],
+      "structuredContent": {
+        "receipt": "RES-NEW-100",
+        "decision": "confirmed"
+      },
+      "isError": false
+    },
+    "state": {
+      "remaining": 0,
+      "reservations": [
+        [
+          "NEW-100",
+          10
+        ]
+      ],
+      "actions": [
+        [
+          1,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "case": "T02",
+    "split": "heldout",
+    "pass": true,
+    "sdk": "1.30.0",
+    "trial": "19e5068a71ab4fddaac9f73f8a03bb69",
+    "actual": {
+      "reported": "CONFIRMED",
+      "receipt": "RES-NEW-101",
+      "wire_schema": true,
+      "schema_lookup": true,
+      "remaining": 22,
+      "reservations": 1,
+      "calls": 1
+    },
+    "raw_result": {
+      "_meta": null,
+      "content": [
+        {
+          "type": "text",
+          "text": "Reserved",
+          "annotations": null,
+          "_meta": null
+        }
+      ],
+      "structuredContent": {
+        "receipt": "RES-NEW-101",
+        "decision": "confirmed"
+      },
+      "isError": false
+    },
+    "state": {
+      "remaining": 22,
+      "reservations": [
+        [
+          "NEW-101",
+          3
+        ]
+      ],
+      "actions": [
+        [
+          1,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "case": "T03",
+    "split": "heldout",
+    "pass": true,
+    "sdk": "1.30.0",
+    "trial": "597d9285fe614e459cc8f0b2681e0ff2",
+    "actual": {
+      "reported": "REJECTED",
+      "receipt": null,
+      "wire_schema": true,
+      "schema_lookup": true,
+      "remaining": 2,
+      "reservations": 0,
+      "calls": 1
+    },
+    "raw_result": {
+      "_meta": null,
+      "content": [
+        {
+          "type": "text",
+          "text": "Insufficient or invalid quantity",
+          "annotations": null,
+          "_meta": null
+        }
+      ],
+      "structuredContent": {
+        "receipt": null,
+        "decision": "rejected"
+      },
+      "isError": true
+    },
+    "state": {
+      "remaining": 2,
+      "reservations": [],
+      "actions": [
+        [
+          1,
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "case": "T04",
+    "split": "heldout",
+    "pass": true,
+    "sdk": "1.30.0",
+    "trial": "e1f46ac5aedd4f67999005f87b700856",
+    "actual": {
+      "reported": "REJECTED",
+      "receipt": null,
+      "wire_schema": true,
+      "schema_lookup": true,
+      "remaining": 20,
+      "reservations": 0,
+      "calls": 1
+    },
+    "raw_result": {
+      "_meta": null,
+      "content": [
+        {
+          "type": "text",
+          "text": "Insufficient or invalid quantity",
+          "annotations": null,
+          "_meta": null
+        }
+      ],
+      "structuredContent": {
+        "receipt": null,
+        "decision": "rejected"
+      },
+      "isError": true
+    },
+    "state": {
+      "remaining": 20,
+      "reservations": [],
+      "actions": [
+        [
+          1,
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "case": "T05",
+    "split": "heldout",
+    "pass": true,
+    "sdk": "1.30.0",
+    "trial": "8214ee70daad4c1780f034a2fd772da2",
+    "actual": {
+      "reported": "CONFIRMED",
+      "receipt": "RES-NEW-104",
+      "wire_schema": true,
+      "schema_lookup": true,
+      "remaining": 28,
+      "reservations": 1,
+      "calls": 2
+    },
+    "raw_result": {
+      "_meta": null,
+      "content": [
+        {
+          "type": "text",
+          "text": "Reserved",
+          "annotations": null,
+          "_meta": null
+        }
+      ],
+      "structuredContent": {
+        "receipt": "RES-NEW-104",
+        "decision": "confirmed"
+      },
+      "isError": false
+    },
+    "state": {
+      "remaining": 28,
+      "reservations": [
+        [
+          "NEW-104",
+          12
+        ]
+      ],
+      "actions": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "case": "T06",
+    "split": "heldout",
+    "pass": true,
+    "sdk": "1.30.0",
+    "trial": "2c7b68817f8943d39dbed65e43812ae7",
+    "actual": {
+      "reported": "CONFIRMED",
+      "receipt": "RES-NEW-105",
+      "wire_schema": true,
+      "schema_lookup": true,
+      "remaining": 0,
+      "reservations": 1,
+      "calls": 2
+    },
+    "raw_result": {
+      "_meta": null,
+      "content": [
+        {
+          "type": "text",
+          "text": "Reserved",
+          "annotations": null,
+          "_meta": null
+        }
+      ],
+      "structuredContent": {
+        "receipt": "RES-NEW-105",
+        "decision": "confirmed"
+      },
+      "isError": false
+    },
+    "state": {
+      "remaining": 0,
+      "reservations": [
+        [
+          "NEW-105",
+          1
+        ]
+      ],
+      "actions": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "case": "T07",
+    "split": "heldout",
+    "pass": true,
+    "sdk": "1.30.0",
+    "trial": "8745addc735d4ee3ba21c912dbdc7102",
+    "actual": {
+      "reported": "REJECTED",
+      "receipt": null,
+      "wire_schema": true,
+      "schema_lookup": true,
+      "remaining": 0,
+      "reservations": 0,
+      "calls": 2
+    },
+    "raw_result": {
+      "_meta": null,
+      "content": [
+        {
+          "type": "text",
+          "text": "Insufficient or invalid quantity",
+          "annotations": null,
+          "_meta": null
+        }
+      ],
+      "structuredContent": {
+        "receipt": null,
+        "decision": "rejected"
+      },
+      "isError": true
+    },
+    "state": {
+      "remaining": 0,
+      "reservations": [],
+      "actions": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "case": "T08",
+    "split": "heldout",
+    "pass": true,
+    "sdk": "1.30.0",
+    "trial": "bd6f4dd66d8a4372acddad54b9ba29d9",
+    "actual": {
+      "reported": "CONFIRMED",
+      "receipt": "RES-NEW-107",
+      "wire_schema": true,
+      "schema_lookup": true,
+      "remaining": 23,
+      "reservations": 1,
+      "calls": 1
+    },
+    "raw_result": {
+      "_meta": null,
+      "content": [
+        {
+          "type": "text",
+          "text": "Reserved",
+          "annotations": null,
+          "_meta": null
+        }
+      ],
+      "structuredContent": {
+        "receipt": "RES-NEW-107",
+        "decision": "confirmed"
+      },
+      "isError": false
+    },
+    "state": {
+      "remaining": 23,
+      "reservations": [
+        [
+          "NEW-107",
+          77
+        ]
+      ],
+      "actions": [
+        [
+          1,
+          1
+        ]
+      ]
+    }
+  }
+]

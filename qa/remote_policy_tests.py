@@ -1,0 +1,31 @@
+"""Simulated remote response tests only. No external inference, no secret."""
+import os,unittest,tempfile,json
+from pathlib import Path
+from unittest.mock import patch
+import remote_proposer as r
+class Response:
+ def __init__(self,obj):self.obj=obj
+ def __enter__(self):return self
+ def __exit__(self,*_):pass
+ def read(self):return json.dumps(self.obj).encode()
+class RemotePolicy(unittest.TestCase):
+ def test_unverified_no_requests(self):
+  with patch.dict(os.environ,{'MEND_PROVIDER':'openrouter-free','MEND_OPENROUTER_FREE_CONFIRMED':'no'},clear=True),patch.object(r.urllib.request,'urlopen') as u:
+   with self.assertRaises(RuntimeError):r.propose_remote(Path('/tmp'),{},'mcp')
+   u.assert_not_called()
+ def test_provider_boundaries(self):
+  catalog={'data':[{'id':r.OPENROUTER_MODEL,'pricing':{'prompt':'0','completion':'0'}}]}
+  answer={'model':r.OPENROUTER_MODEL,'usage':{'cost':0},'choices':[{'message':{'content':'{"ranked":["1111","1011","bad"]}'}}]}
+  with tempfile.TemporaryDirectory() as tmp,patch.object(r,'ROOT',Path(tmp)),patch.dict(os.environ,{'MEND_PROVIDER':'openrouter-free','MEND_OPENROUTER_FREE_CONFIRMED':'yes','OPENROUTER_API_KEY':'FAKE_TEST_KEY'},clear=True):
+   with patch.object(r.urllib.request,'urlopen',side_effect=[Response(catalog),Response(answer)]) as u:
+    result=r.propose_remote(Path(tmp),{'dummy':'fictional'},'mcp')
+    self.assertEqual(result[0],['1111','1011'])
+    req=u.call_args_list[1].args[0];body=json.loads(req.data);self.assertEqual(body['model'],r.OPENROUTER_MODEL);self.assertFalse(body['provider']['allow_fallbacks']);self.assertNotIn('models',body);self.assertNotIn('plugins',body)
+    self.assertNotIn('FAKE_TEST_KEY',(Path(tmp)/'model-output.json').read_text())
+   with patch.object(r.urllib.request,'urlopen',side_effect=[Response({'data':[]})]) as u:
+    with self.assertRaises(RuntimeError):r.propose_remote(Path(tmp),{},'mcp')
+    self.assertEqual(u.call_count,1)
+   with patch.object(r.urllib.request,'urlopen',side_effect=[Response(catalog),Response({**answer,'usage':{'cost':0.001}})]) as u:
+    with self.assertRaises(RuntimeError):r.propose_remote(Path(tmp),{},'mcp')
+    self.assertEqual(u.call_count,2)
+if __name__=='__main__':unittest.main()

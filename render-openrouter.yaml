@@ -1,0 +1,27 @@
+services:
+  - type: web
+    name: mend-verification
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python server.py
+    healthCheckPath: /api/health
+    envVars:
+      - key: MEND_PUBLIC_MODE
+        value: "yes"
+      - key: MEND_BIND
+        value: "0.0.0.0"
+      - key: OPENBLAS_NUM_THREADS
+        value: "1"
+      - key: OMP_NUM_THREADS
+        value: "1"
+      - key: AGENT_LEARNING_SYNC
+        value: local
+      - key: LITELLM_LOCAL_MODEL_COST_MAP
+        value: "True"
+      - key: MEND_PROVIDER
+        value: openrouter-free
+      - key: MEND_OPENROUTER_FREE_CONFIRMED
+        sync: false
+      - key: OPENROUTER_API_KEY
+        sync: false

@@ -1,0 +1,28 @@
+{
+  "run": "c0bc2c15feef40019bbfd3f80028afc6",
+  "spans": 23,
+  "candidate_spans": 20,
+  "distinct_trace_ids": 1,
+  "result": {
+    "decision": "VERIFIED",
+    "reason": "Real MCP SDK migration repaired; all unseen contracts and ledger checks matched.",
+    "mapping": "1111",
+    "verified_cases": 8,
+    "total_cases": 8,
+    "direct_first_heldout": 0,
+    "documented_heldout": 8,
+    "unchanged_heldout": 0,
+    "model_ms": 38822,
+    "elapsed_ms": 54766,
+    "additional_case_passed": 1,
+    "additional_case_total": 1,
+    "patch": {
+      "error field": "is_error",
+      "receipt field": "structured_content",
+      "schema field": "input_schema",
+      "wire serialization": "by_alias",
+      "scope": "verified bounded source patch; manual review required"
+    }
+  },
+  "source": "Actual live local model, native MCP, Future AGI evaluation and local FITracer; not cloud Observe"
+}

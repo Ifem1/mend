@@ -1,0 +1,11 @@
+# Security and reliability boundaries
+
+- Public input is restricted to supported authored release IDs and bounded synthetic integers/booleans for one additional MCP case. No arbitrary URL, code, file or customer information is accepted.
+- Model output is validated against a finite mapping menu; no generated code is executed. The MCP source diff is a deterministic bounded replacement of known spans. The local developer kit intentionally runs the developer's trusted code and must not be served as an untrusted-code endpoint.
+- The model receives calibration only, not unseen or additional judge cases. Independent ledger readback and Future AGI equality must agree. Any incomplete/mismatched or held-out failing evaluation holds. An interrupted or failed run does not give a verified patch.
+- Single active run, finite test size, public daily local cap, cooldown, fixed free-only provider and no automatic paid fallback. Actual provider-side free limits remain the spending boundary because local disk can reset.
+- UI request identities are persisted before submission; same ID/inputs reuse a run, conflicting inputs reject, incomplete outcomes reconcile without auto-resubmission. On restart, previously running work becomes HOLD. Historical evidence is labeled.
+- Strict origin check for browser POST and restrictive CSP, no-frame, nosniff, no-referrer and permissions policy. Synthetic records are publicly inspectable by design. No accounts or private user data are collected. Do not use a demo as a multi-tenant production agent service.
+- Local FITracer spans redact inputs/outputs and retain only bounded metadata, IDs, timing and span status. No cloud Observe upload is currently configured.
+- OpenRouter free model is fixed, live catalog checked for zero prompt/completion price before call, no paid fallback/plugins; abort if returned cost is missing or nonzero. Cloudflare path requires explicit verified Free plan. No secret is written to repository or evidence. Actual provider/account and deployment verification remain separate gates.
+- Unverified limitations: genuine external adoption, service availability under free-host cold starts/restarts, model availability and latency, broader uncontrolled integrations, actual cloud trace ingestion. No production execution or guaranteed repair claim.

@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "node-llama-cpp": "^3.22.5",
+    "three": "^0.184.0"
+  }
+}

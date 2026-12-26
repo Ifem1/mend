@@ -1,0 +1,15 @@
+{
+  "operations": 56,
+  "heldout": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "errors": [],
+  "decision": "VERIFIED"
+}

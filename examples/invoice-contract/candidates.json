@@ -1,0 +1,1 @@
+{"baseline":"000","reference":"111","dimensions":["normalize numeric account strings using left-to-right union","restore omitted memo default","serialize public accountId alias"],"mappings":["000","001","010","011","100","101","110","111"]}

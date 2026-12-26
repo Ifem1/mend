@@ -1,0 +1,13 @@
+[
+ {"id":"C01","split":"calibration","input":{"accountId":"0042","amount":31},"expected":{"status":"ACCEPTED","wire":{"accountId":42,"memo":null,"amount":31}}},
+ {"id":"C02","split":"calibration","input":{"accountId":"B-01","memo":"monthly","amount":10},"expected":{"status":"ACCEPTED","wire":{"accountId":"B-01","memo":"monthly","amount":10}}},
+ {"id":"C03","split":"calibration","input":{"accountId":12,"memo":null,"amount":"20"},"expected":{"status":"ACCEPTED","wire":{"accountId":12,"memo":null,"amount":20}}},
+ {"id":"T01","split":"heldout","input":{"accountId":"901","amount":7},"expected":{"status":"ACCEPTED","wire":{"accountId":901,"memo":null,"amount":7}}},
+ {"id":"T02","split":"heldout","input":{"accountId":"NB-50","amount":200},"expected":{"status":"ACCEPTED","wire":{"accountId":"NB-50","memo":null,"amount":200}}},
+ {"id":"T03","split":"heldout","input":{"accountId":"0","memo":"zero","amount":"8"},"expected":{"status":"ACCEPTED","wire":{"accountId":0,"memo":"zero","amount":8}}},
+ {"id":"T04","split":"heldout","input":{"accountId":"0831","memo":null,"amount":150},"expected":{"status":"ACCEPTED","wire":{"accountId":831,"memo":null,"amount":150}}},
+ {"id":"T05","split":"heldout","input":{"accountId":49,"amount":0},"expected":{"status":"ACCEPTED","wire":{"accountId":49,"memo":null,"amount":0}}},
+ {"id":"T06","split":"heldout","input":{"accountId":null,"amount":13},"expected":{"status":"REJECTED","wire":null}},
+ {"id":"T07","split":"heldout","input":{"accountId":"A-02","memo":"x","amount":"invalid"},"expected":{"status":"REJECTED","wire":null}},
+ {"id":"T08","split":"heldout","input":{"accountId":"-50","memo":"","amount":12},"expected":{"status":"ACCEPTED","wire":{"accountId":-50,"memo":"","amount":12}}}
+]

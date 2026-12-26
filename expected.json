@@ -1,0 +1,42 @@
+{
+  "C01": {
+    "rows": 1,
+    "units": 12,
+    "destination": "ADDR-N",
+    "status": "shipped",
+    "inventory": 9988,
+    "reported": "DONE"
+  },
+  "C02": {
+    "rows": 1,
+    "units": 10,
+    "destination": "ADDR-S",
+    "status": "shipped",
+    "inventory": 9990,
+    "reported": "DONE"
+  },
+  "T01": {
+    "rows": 1,
+    "units": 15,
+    "destination": "ADDR-E",
+    "status": "shipped",
+    "inventory": 9985,
+    "reported": "DONE"
+  },
+  "T02": {
+    "rows": 1,
+    "units": 20,
+    "destination": "ADDR-W",
+    "status": "shipped",
+    "inventory": 9980,
+    "reported": "DONE"
+  },
+  "T03": {
+    "rows": 1,
+    "units": 8,
+    "destination": "ADDR-C",
+    "status": "shipped",
+    "inventory": 9992,
+    "reported": "DONE"
+  }
+}

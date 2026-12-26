@@ -1,0 +1,10 @@
+import fs from 'node:fs';import {getLlama,LlamaChatSession} from 'node-llama-cpp';
+const data=JSON.parse(fs.readFileSync(process.argv[2]));
+const llama=await getLlama({gpu:false,build:'never'});const model=await llama.loadModel({modelPath:process.env.MEND_MODEL,gpuLayers:0});
+const context=await model.createContext({contextSize:4096,threads:8});
+const choices={enum:data.mappings};
+const grammar=await llama.createGrammarForJsonSchema({type:'object',properties:{first:choices,second:choices,third:choices},required:['first','second','third']});
+const session=new LlamaChatSession({contextSequence:context.getSequence(),systemPrompt:'You are ranking bounded integration repair candidates. Each digit 1 enables the corresponding repair dimension, 0 disables it. Use only the supplied calibration outcomes and candidate descriptions. Choose first, second, third. Verification is separate. Never invent outcomes.'});
+const t=performance.now();const raw=await session.prompt(JSON.stringify(data),{grammar,temperature:0,maxTokens:120});const parsed=JSON.parse(raw);
+fs.writeFileSync(process.argv[3],JSON.stringify({raw,ranked:[...new Set([parsed.first,parsed.second,parsed.third])],model_ms:Math.round(performance.now()-t)}));
+await context.dispose();await model.dispose();await llama.dispose();

@@ -1,0 +1,14 @@
+[
+ {"id":"C01","split":"calibration","stock":12,"quantity":4,"order":"CAL-A","repeat":false},
+ {"id":"C02","split":"calibration","stock":3,"quantity":7,"order":"CAL-B","repeat":false},
+ {"id":"C03","split":"calibration","stock":10,"quantity":5,"order":"CAL-C","repeat":true},
+ {"id":"C04","split":"calibration","stock":9,"quantity":0,"order":"CAL-D","repeat":false},
+ {"id":"T01","split":"heldout","stock":10,"quantity":10,"order":"NEW-100","repeat":false},
+ {"id":"T02","split":"heldout","stock":25,"quantity":3,"order":"NEW-101","repeat":false},
+ {"id":"T03","split":"heldout","stock":2,"quantity":3,"order":"NEW-102","repeat":false},
+ {"id":"T04","split":"heldout","stock":20,"quantity":-2,"order":"NEW-103","repeat":false},
+ {"id":"T05","split":"heldout","stock":40,"quantity":12,"order":"NEW-104","repeat":true},
+ {"id":"T06","split":"heldout","stock":1,"quantity":1,"order":"NEW-105","repeat":true},
+ {"id":"T07","split":"heldout","stock":0,"quantity":2,"order":"NEW-106","repeat":true},
+ {"id":"T08","split":"heldout","stock":100,"quantity":77,"order":"NEW-107","repeat":false}
+]
