@@ -35,4 +35,14 @@ class RemotePolicy(unittest.TestCase):
     with patch.object(r.urllib.request,'urlopen',side_effect=failure) as u:
      with self.assertRaises(RuntimeError) as ctx:r.propose_remote(Path(tmp),{},'mcp')
      self.assertIn(expected,str(ctx.exception));self.assertNotIn('FAKE_TEST_SECRET',str(ctx.exception));self.assertNotIn('example.com',str(ctx.exception));u.assert_called_once()
+ def test_current_workers_model_response(self):
+  answer={'success':True,'result':{'model':r.MODEL,'choices':[{'finish_reason':'stop','message':{'content':'{"ranked":["1111","0010"]}','reasoning':'PRIVATE_REASONING_UNUSED'}}],'usage':{'neurons':22}}}
+  env={'MEND_PROVIDER':'workers-ai','MEND_WORKERS_AI_FREE_CONFIRMED':'yes','CF_ACCOUNT_ID':'a'*32,'CF_WORKERS_AI_TOKEN':'FAKE_TEST_SECRET'}
+  with tempfile.TemporaryDirectory() as tmp,patch.object(r,'ROOT',Path(tmp)),patch.dict(os.environ,env,clear=True):
+   with patch.object(r.urllib.request,'urlopen',return_value=Response(answer)) as u:
+    self.assertEqual(r.propose_remote(Path(tmp),{},'mcp')[0],['1111','0010']);self.assertEqual(json.loads(u.call_args.args[0].data)['reasoning_effort'],'low');u.assert_called_once();proof=(Path(tmp)/'model-output.json').read_text();self.assertNotIn('PRIVATE_REASONING_UNUSED',proof);self.assertNotIn('FAKE_TEST_SECRET',proof)
+   answer['result']['choices'][0]['finish_reason']='length'
+   with patch.object(r.urllib.request,'urlopen',return_value=Response(answer)) as u:
+    with self.assertRaises(RuntimeError):r.propose_remote(Path(tmp),{},'mcp')
+    u.assert_called_once()
 if __name__=='__main__':unittest.main()

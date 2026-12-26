@@ -26,7 +26,7 @@ def worker(job):
         with lock:job.update(status='complete',result=result);save(job)
     except Exception as exc:
         discard_patch(folder)
-        safe_prefixes=('Free inference','Server inference configuration','Free model catalog','Daily public demo inference','Hosted model could not','Invalid hosted model','No valid hosted','Unexpected model identity','Unexpected nonzero inference cost','Future AGI evaluation disabled')
+        safe_prefixes=('Free inference','Server inference configuration','Free model catalog','Daily public demo inference','Hosted model could not','Hosted model request rejected (HTTP ','Hosted model network connection failed or timed out','Invalid hosted model','No valid hosted','Unexpected model identity','Unexpected nonzero inference cost','Future AGI evaluation disabled')
         message=str(exc)[:300]
         reason=message if not policy.PUBLIC or message.startswith(safe_prefixes) else 'Verification could not complete. No recommendation issued.'
         with lock:job.update(status='error',result={'decision':'HOLD','reason':reason});save(job)
