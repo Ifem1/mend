@@ -1,0 +1,14 @@
+[
+ {"id":"E01","difficulty":"easy","stock":19,"quantity":7,"order":"RL-E01","repeat":false},
+ {"id":"E02","difficulty":"easy","stock":11,"quantity":11,"order":"RL-E02","repeat":false},
+ {"id":"E03","difficulty":"easy","stock":5,"quantity":2,"order":"RL-E03","repeat":false},
+ {"id":"E04","difficulty":"easy","stock":23,"quantity":9,"order":"RL-E04","repeat":false},
+ {"id":"M01","difficulty":"medium","stock":6,"quantity":8,"order":"RL-M01","repeat":false},
+ {"id":"M02","difficulty":"medium","stock":8,"quantity":0,"order":"RL-M02","repeat":false},
+ {"id":"M03","difficulty":"medium","stock":14,"quantity":-5,"order":"RL-M03","repeat":false},
+ {"id":"M04","difficulty":"medium","stock":0,"quantity":3,"order":"RL-M04","repeat":false},
+ {"id":"H01","difficulty":"hard","stock":29,"quantity":17,"order":"RL-H01","repeat":true},
+ {"id":"H02","difficulty":"hard","stock":13,"quantity":13,"order":"RL-H02","repeat":true},
+ {"id":"H03","difficulty":"hard","stock":4,"quantity":9,"order":"RL-H03","repeat":true},
+ {"id":"H04","difficulty":"hard","stock":0,"quantity":-1,"order":"RL-H04","repeat":true}
+]

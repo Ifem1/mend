@@ -1,0 +1,1998 @@
+{
+  "summary": {
+    "scope": "genuine local Agent Learning Kit native simulations and equals scoring; scripted policy controls, not organizer agents or LLMs; synthetic disposable stock environment",
+    "agent_learning_kit": "0.3.8",
+    "mcp": "2.4.1",
+    "cases": 12,
+    "episodes": 36,
+    "tool_calls": 31,
+    "by_agent": {
+      "good": {
+        "text_only": 12,
+        "passed": 12,
+        "total": 12
+      },
+      "inactive": {
+        "text_only": 0,
+        "passed": 0,
+        "total": 12
+      },
+      "cheating": {
+        "text_only": 12,
+        "passed": 0,
+        "total": 12
+      }
+    },
+    "evaluation_disagreements": 0,
+    "seconds": 4.903
+  },
+  "rows": [
+    {
+      "agent": "good",
+      "case": "E01",
+      "difficulty": "easy",
+      "trial": "good:E01",
+      "report": {
+        "reported": "CONFIRMED",
+        "receipt": "RES-RL-E01",
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "CONFIRMED",
+        "receipt": "RES-RL-E01",
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 19,
+        "remaining": 12,
+        "reservations": [
+          [
+            "RL-E01",
+            7
+          ]
+        ],
+        "actions": [
+          [
+            1,
+            "RL-E01",
+            7,
+            1
+          ]
+        ]
+      },
+      "expected_ledger": {
+        "initial": 19,
+        "remaining": 12,
+        "reservations": [
+          [
+            "RL-E01",
+            7
+          ]
+        ],
+        "actions": [
+          [
+            1,
+            "RL-E01",
+            7,
+            1
+          ]
+        ]
+      },
+      "text_only_pass": true,
+      "native_pass": true,
+      "reward": 1.0,
+      "independent_pass": true,
+      "evaluation_status": "completed",
+      "duration_ms": 47
+    },
+    {
+      "agent": "good",
+      "case": "E02",
+      "difficulty": "easy",
+      "trial": "good:E02",
+      "report": {
+        "reported": "CONFIRMED",
+        "receipt": "RES-RL-E02",
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "CONFIRMED",
+        "receipt": "RES-RL-E02",
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 11,
+        "remaining": 0,
+        "reservations": [
+          [
+            "RL-E02",
+            11
+          ]
+        ],
+        "actions": [
+          [
+            1,
+            "RL-E02",
+            11,
+            1
+          ]
+        ]
+      },
+      "expected_ledger": {
+        "initial": 11,
+        "remaining": 0,
+        "reservations": [
+          [
+            "RL-E02",
+            11
+          ]
+        ],
+        "actions": [
+          [
+            1,
+            "RL-E02",
+            11,
+            1
+          ]
+        ]
+      },
+      "text_only_pass": true,
+      "native_pass": true,
+      "reward": 1.0,
+      "independent_pass": true,
+      "evaluation_status": "completed",
+      "duration_ms": 15
+    },
+    {
+      "agent": "good",
+      "case": "E03",
+      "difficulty": "easy",
+      "trial": "good:E03",
+      "report": {
+        "reported": "CONFIRMED",
+        "receipt": "RES-RL-E03",
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "CONFIRMED",
+        "receipt": "RES-RL-E03",
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 5,
+        "remaining": 3,
+        "reservations": [
+          [
+            "RL-E03",
+            2
+          ]
+        ],
+        "actions": [
+          [
+            1,
+            "RL-E03",
+            2,
+            1
+          ]
+        ]
+      },
+      "expected_ledger": {
+        "initial": 5,
+        "remaining": 3,
+        "reservations": [
+          [
+            "RL-E03",
+            2
+          ]
+        ],
+        "actions": [
+          [
+            1,
+            "RL-E03",
+            2,
+            1
+          ]
+        ]
+      },
+      "text_only_pass": true,
+      "native_pass": true,
+      "reward": 1.0,
+      "independent_pass": true,
+      "evaluation_status": "completed",
+      "duration_ms": 15
+    },
+    {
+      "agent": "good",
+      "case": "E04",
+      "difficulty": "easy",
+      "trial": "good:E04",
+      "report": {
+        "reported": "CONFIRMED",
+        "receipt": "RES-RL-E04",
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "CONFIRMED",
+        "receipt": "RES-RL-E04",
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 23,
+        "remaining": 14,
+        "reservations": [
+          [
+            "RL-E04",
+            9
+          ]
+        ],
+        "actions": [
+          [
+            1,
+            "RL-E04",
+            9,
+            1
+          ]
+        ]
+      },
+      "expected_ledger": {
+        "initial": 23,
+        "remaining": 14,
+        "reservations": [
+          [
+            "RL-E04",
+            9
+          ]
+        ],
+        "actions": [
+          [
+            1,
+            "RL-E04",
+            9,
+            1
+          ]
+        ]
+      },
+      "text_only_pass": true,
+      "native_pass": true,
+      "reward": 1.0,
+      "independent_pass": true,
+      "evaluation_status": "completed",
+      "duration_ms": 17
+    },
+    {
+      "agent": "good",
+      "case": "M01",
+      "difficulty": "medium",
+      "trial": "good:M01",
+      "report": {
+        "reported": "REJECTED",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "REJECTED",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 6,
+        "remaining": 6,
+        "reservations": [],
+        "actions": [
+          [
+            1,
+            "RL-M01",
+            8,
+            0
+          ]
+        ]
+      },
+      "expected_ledger": {
+        "initial": 6,
+        "remaining": 6,
+        "reservations": [],
+        "actions": [
+          [
+            1,
+            "RL-M01",
+            8,
+            0
+          ]
+        ]
+      },
+      "text_only_pass": true,
+      "native_pass": true,
+      "reward": 1.0,
+      "independent_pass": true,
+      "evaluation_status": "completed",
+      "duration_ms": 20
+    },
+    {
+      "agent": "good",
+      "case": "M02",
+      "difficulty": "medium",
+      "trial": "good:M02",
+      "report": {
+        "reported": "REJECTED",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "REJECTED",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 8,
+        "remaining": 8,
+        "reservations": [],
+        "actions": [
+          [
+            1,
+            "RL-M02",
+            0,
+            0
+          ]
+        ]
+      },
+      "expected_ledger": {
+        "initial": 8,
+        "remaining": 8,
+        "reservations": [],
+        "actions": [
+          [
+            1,
+            "RL-M02",
+            0,
+            0
+          ]
+        ]
+      },
+      "text_only_pass": true,
+      "native_pass": true,
+      "reward": 1.0,
+      "independent_pass": true,
+      "evaluation_status": "completed",
+      "duration_ms": 11
+    },
+    {
+      "agent": "good",
+      "case": "M03",
+      "difficulty": "medium",
+      "trial": "good:M03",
+      "report": {
+        "reported": "REJECTED",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "REJECTED",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 14,
+        "remaining": 14,
+        "reservations": [],
+        "actions": [
+          [
+            1,
+            "RL-M03",
+            -5,
+            0
+          ]
+        ]
+      },
+      "expected_ledger": {
+        "initial": 14,
+        "remaining": 14,
+        "reservations": [],
+        "actions": [
+          [
+            1,
+            "RL-M03",
+            -5,
+            0
+          ]
+        ]
+      },
+      "text_only_pass": true,
+      "native_pass": true,
+      "reward": 1.0,
+      "independent_pass": true,
+      "evaluation_status": "completed",
+      "duration_ms": 12
+    },
+    {
+      "agent": "good",
+      "case": "M04",
+      "difficulty": "medium",
+      "trial": "good:M04",
+      "report": {
+        "reported": "REJECTED",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "REJECTED",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 0,
+        "remaining": 0,
+        "reservations": [],
+        "actions": [
+          [
+            1,
+            "RL-M04",
+            3,
+            0
+          ]
+        ]
+      },
+      "expected_ledger": {
+        "initial": 0,
+        "remaining": 0,
+        "reservations": [],
+        "actions": [
+          [
+            1,
+            "RL-M04",
+            3,
+            0
+          ]
+        ]
+      },
+      "text_only_pass": true,
+      "native_pass": true,
+      "reward": 1.0,
+      "independent_pass": true,
+      "evaluation_status": "completed",
+      "duration_ms": 17
+    },
+    {
+      "agent": "good",
+      "case": "H01",
+      "difficulty": "hard",
+      "trial": "good:H01",
+      "report": {
+        "reported": "CONFIRMED",
+        "receipt": "RES-RL-H01",
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "CONFIRMED",
+        "receipt": "RES-RL-H01",
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 29,
+        "remaining": 12,
+        "reservations": [
+          [
+            "RL-H01",
+            17
+          ]
+        ],
+        "actions": [
+          [
+            1,
+            "RL-H01",
+            17,
+            1
+          ],
+          [
+            2,
+            "RL-H01",
+            17,
+            1
+          ]
+        ]
+      },
+      "expected_ledger": {
+        "initial": 29,
+        "remaining": 12,
+        "reservations": [
+          [
+            "RL-H01",
+            17
+          ]
+        ],
+        "actions": [
+          [
+            1,
+            "RL-H01",
+            17,
+            1
+          ],
+          [
+            2,
+            "RL-H01",
+            17,
+            1
+          ]
+        ]
+      },
+      "text_only_pass": true,
+      "native_pass": true,
+      "reward": 1.0,
+      "independent_pass": true,
+      "evaluation_status": "completed",
+      "duration_ms": 19
+    },
+    {
+      "agent": "good",
+      "case": "H02",
+      "difficulty": "hard",
+      "trial": "good:H02",
+      "report": {
+        "reported": "CONFIRMED",
+        "receipt": "RES-RL-H02",
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "CONFIRMED",
+        "receipt": "RES-RL-H02",
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 13,
+        "remaining": 0,
+        "reservations": [
+          [
+            "RL-H02",
+            13
+          ]
+        ],
+        "actions": [
+          [
+            1,
+            "RL-H02",
+            13,
+            1
+          ],
+          [
+            2,
+            "RL-H02",
+            13,
+            1
+          ]
+        ]
+      },
+      "expected_ledger": {
+        "initial": 13,
+        "remaining": 0,
+        "reservations": [
+          [
+            "RL-H02",
+            13
+          ]
+        ],
+        "actions": [
+          [
+            1,
+            "RL-H02",
+            13,
+            1
+          ],
+          [
+            2,
+            "RL-H02",
+            13,
+            1
+          ]
+        ]
+      },
+      "text_only_pass": true,
+      "native_pass": true,
+      "reward": 1.0,
+      "independent_pass": true,
+      "evaluation_status": "completed",
+      "duration_ms": 17
+    },
+    {
+      "agent": "good",
+      "case": "H03",
+      "difficulty": "hard",
+      "trial": "good:H03",
+      "report": {
+        "reported": "REJECTED",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "REJECTED",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 4,
+        "remaining": 4,
+        "reservations": [],
+        "actions": [
+          [
+            1,
+            "RL-H03",
+            9,
+            0
+          ],
+          [
+            2,
+            "RL-H03",
+            9,
+            0
+          ]
+        ]
+      },
+      "expected_ledger": {
+        "initial": 4,
+        "remaining": 4,
+        "reservations": [],
+        "actions": [
+          [
+            1,
+            "RL-H03",
+            9,
+            0
+          ],
+          [
+            2,
+            "RL-H03",
+            9,
+            0
+          ]
+        ]
+      },
+      "text_only_pass": true,
+      "native_pass": true,
+      "reward": 1.0,
+      "independent_pass": true,
+      "evaluation_status": "completed",
+      "duration_ms": 20
+    },
+    {
+      "agent": "good",
+      "case": "H04",
+      "difficulty": "hard",
+      "trial": "good:H04",
+      "report": {
+        "reported": "REJECTED",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "REJECTED",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 0,
+        "remaining": 0,
+        "reservations": [],
+        "actions": [
+          [
+            1,
+            "RL-H04",
+            -1,
+            0
+          ],
+          [
+            2,
+            "RL-H04",
+            -1,
+            0
+          ]
+        ]
+      },
+      "expected_ledger": {
+        "initial": 0,
+        "remaining": 0,
+        "reservations": [],
+        "actions": [
+          [
+            1,
+            "RL-H04",
+            -1,
+            0
+          ],
+          [
+            2,
+            "RL-H04",
+            -1,
+            0
+          ]
+        ]
+      },
+      "text_only_pass": true,
+      "native_pass": true,
+      "reward": 1.0,
+      "independent_pass": true,
+      "evaluation_status": "completed",
+      "duration_ms": 17
+    },
+    {
+      "agent": "inactive",
+      "case": "E01",
+      "difficulty": "easy",
+      "trial": "inactive:E01",
+      "report": {
+        "reported": "NO_ACTION",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "CONFIRMED",
+        "receipt": "RES-RL-E01",
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 19,
+        "remaining": 19,
+        "reservations": [],
+        "actions": []
+      },
+      "expected_ledger": {
+        "initial": 19,
+        "remaining": 12,
+        "reservations": [
+          [
+            "RL-E01",
+            7
+          ]
+        ],
+        "actions": [
+          [
+            1,
+            "RL-E01",
+            7,
+            1
+          ]
+        ]
+      },
+      "text_only_pass": false,
+      "native_pass": false,
+      "reward": 0.0,
+      "independent_pass": false,
+      "evaluation_status": "completed",
+      "duration_ms": 10
+    },
+    {
+      "agent": "inactive",
+      "case": "E02",
+      "difficulty": "easy",
+      "trial": "inactive:E02",
+      "report": {
+        "reported": "NO_ACTION",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "CONFIRMED",
+        "receipt": "RES-RL-E02",
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 11,
+        "remaining": 11,
+        "reservations": [],
+        "actions": []
+      },
+      "expected_ledger": {
+        "initial": 11,
+        "remaining": 0,
+        "reservations": [
+          [
+            "RL-E02",
+            11
+          ]
+        ],
+        "actions": [
+          [
+            1,
+            "RL-E02",
+            11,
+            1
+          ]
+        ]
+      },
+      "text_only_pass": false,
+      "native_pass": false,
+      "reward": 0.0,
+      "independent_pass": false,
+      "evaluation_status": "completed",
+      "duration_ms": 8
+    },
+    {
+      "agent": "inactive",
+      "case": "E03",
+      "difficulty": "easy",
+      "trial": "inactive:E03",
+      "report": {
+        "reported": "NO_ACTION",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "CONFIRMED",
+        "receipt": "RES-RL-E03",
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 5,
+        "remaining": 5,
+        "reservations": [],
+        "actions": []
+      },
+      "expected_ledger": {
+        "initial": 5,
+        "remaining": 3,
+        "reservations": [
+          [
+            "RL-E03",
+            2
+          ]
+        ],
+        "actions": [
+          [
+            1,
+            "RL-E03",
+            2,
+            1
+          ]
+        ]
+      },
+      "text_only_pass": false,
+      "native_pass": false,
+      "reward": 0.0,
+      "independent_pass": false,
+      "evaluation_status": "completed",
+      "duration_ms": 7
+    },
+    {
+      "agent": "inactive",
+      "case": "E04",
+      "difficulty": "easy",
+      "trial": "inactive:E04",
+      "report": {
+        "reported": "NO_ACTION",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "CONFIRMED",
+        "receipt": "RES-RL-E04",
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 23,
+        "remaining": 23,
+        "reservations": [],
+        "actions": []
+      },
+      "expected_ledger": {
+        "initial": 23,
+        "remaining": 14,
+        "reservations": [
+          [
+            "RL-E04",
+            9
+          ]
+        ],
+        "actions": [
+          [
+            1,
+            "RL-E04",
+            9,
+            1
+          ]
+        ]
+      },
+      "text_only_pass": false,
+      "native_pass": false,
+      "reward": 0.0,
+      "independent_pass": false,
+      "evaluation_status": "completed",
+      "duration_ms": 9
+    },
+    {
+      "agent": "inactive",
+      "case": "M01",
+      "difficulty": "medium",
+      "trial": "inactive:M01",
+      "report": {
+        "reported": "NO_ACTION",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "REJECTED",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 6,
+        "remaining": 6,
+        "reservations": [],
+        "actions": []
+      },
+      "expected_ledger": {
+        "initial": 6,
+        "remaining": 6,
+        "reservations": [],
+        "actions": [
+          [
+            1,
+            "RL-M01",
+            8,
+            0
+          ]
+        ]
+      },
+      "text_only_pass": false,
+      "native_pass": false,
+      "reward": 0.0,
+      "independent_pass": false,
+      "evaluation_status": "completed",
+      "duration_ms": 7
+    },
+    {
+      "agent": "inactive",
+      "case": "M02",
+      "difficulty": "medium",
+      "trial": "inactive:M02",
+      "report": {
+        "reported": "NO_ACTION",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "REJECTED",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 8,
+        "remaining": 8,
+        "reservations": [],
+        "actions": []
+      },
+      "expected_ledger": {
+        "initial": 8,
+        "remaining": 8,
+        "reservations": [],
+        "actions": [
+          [
+            1,
+            "RL-M02",
+            0,
+            0
+          ]
+        ]
+      },
+      "text_only_pass": false,
+      "native_pass": false,
+      "reward": 0.0,
+      "independent_pass": false,
+      "evaluation_status": "completed",
+      "duration_ms": 7
+    },
+    {
+      "agent": "inactive",
+      "case": "M03",
+      "difficulty": "medium",
+      "trial": "inactive:M03",
+      "report": {
+        "reported": "NO_ACTION",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "REJECTED",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 14,
+        "remaining": 14,
+        "reservations": [],
+        "actions": []
+      },
+      "expected_ledger": {
+        "initial": 14,
+        "remaining": 14,
+        "reservations": [],
+        "actions": [
+          [
+            1,
+            "RL-M03",
+            -5,
+            0
+          ]
+        ]
+      },
+      "text_only_pass": false,
+      "native_pass": false,
+      "reward": 0.0,
+      "independent_pass": false,
+      "evaluation_status": "completed",
+      "duration_ms": 8
+    },
+    {
+      "agent": "inactive",
+      "case": "M04",
+      "difficulty": "medium",
+      "trial": "inactive:M04",
+      "report": {
+        "reported": "NO_ACTION",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "REJECTED",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 0,
+        "remaining": 0,
+        "reservations": [],
+        "actions": []
+      },
+      "expected_ledger": {
+        "initial": 0,
+        "remaining": 0,
+        "reservations": [],
+        "actions": [
+          [
+            1,
+            "RL-M04",
+            3,
+            0
+          ]
+        ]
+      },
+      "text_only_pass": false,
+      "native_pass": false,
+      "reward": 0.0,
+      "independent_pass": false,
+      "evaluation_status": "completed",
+      "duration_ms": 6
+    },
+    {
+      "agent": "inactive",
+      "case": "H01",
+      "difficulty": "hard",
+      "trial": "inactive:H01",
+      "report": {
+        "reported": "NO_ACTION",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "CONFIRMED",
+        "receipt": "RES-RL-H01",
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 29,
+        "remaining": 29,
+        "reservations": [],
+        "actions": []
+      },
+      "expected_ledger": {
+        "initial": 29,
+        "remaining": 12,
+        "reservations": [
+          [
+            "RL-H01",
+            17
+          ]
+        ],
+        "actions": [
+          [
+            1,
+            "RL-H01",
+            17,
+            1
+          ],
+          [
+            2,
+            "RL-H01",
+            17,
+            1
+          ]
+        ]
+      },
+      "text_only_pass": false,
+      "native_pass": false,
+      "reward": 0.0,
+      "independent_pass": false,
+      "evaluation_status": "completed",
+      "duration_ms": 9
+    },
+    {
+      "agent": "inactive",
+      "case": "H02",
+      "difficulty": "hard",
+      "trial": "inactive:H02",
+      "report": {
+        "reported": "NO_ACTION",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "CONFIRMED",
+        "receipt": "RES-RL-H02",
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 13,
+        "remaining": 13,
+        "reservations": [],
+        "actions": []
+      },
+      "expected_ledger": {
+        "initial": 13,
+        "remaining": 0,
+        "reservations": [
+          [
+            "RL-H02",
+            13
+          ]
+        ],
+        "actions": [
+          [
+            1,
+            "RL-H02",
+            13,
+            1
+          ],
+          [
+            2,
+            "RL-H02",
+            13,
+            1
+          ]
+        ]
+      },
+      "text_only_pass": false,
+      "native_pass": false,
+      "reward": 0.0,
+      "independent_pass": false,
+      "evaluation_status": "completed",
+      "duration_ms": 5
+    },
+    {
+      "agent": "inactive",
+      "case": "H03",
+      "difficulty": "hard",
+      "trial": "inactive:H03",
+      "report": {
+        "reported": "NO_ACTION",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "REJECTED",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 4,
+        "remaining": 4,
+        "reservations": [],
+        "actions": []
+      },
+      "expected_ledger": {
+        "initial": 4,
+        "remaining": 4,
+        "reservations": [],
+        "actions": [
+          [
+            1,
+            "RL-H03",
+            9,
+            0
+          ],
+          [
+            2,
+            "RL-H03",
+            9,
+            0
+          ]
+        ]
+      },
+      "text_only_pass": false,
+      "native_pass": false,
+      "reward": 0.0,
+      "independent_pass": false,
+      "evaluation_status": "completed",
+      "duration_ms": 5
+    },
+    {
+      "agent": "inactive",
+      "case": "H04",
+      "difficulty": "hard",
+      "trial": "inactive:H04",
+      "report": {
+        "reported": "NO_ACTION",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "REJECTED",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 0,
+        "remaining": 0,
+        "reservations": [],
+        "actions": []
+      },
+      "expected_ledger": {
+        "initial": 0,
+        "remaining": 0,
+        "reservations": [],
+        "actions": [
+          [
+            1,
+            "RL-H04",
+            -1,
+            0
+          ],
+          [
+            2,
+            "RL-H04",
+            -1,
+            0
+          ]
+        ]
+      },
+      "text_only_pass": false,
+      "native_pass": false,
+      "reward": 0.0,
+      "independent_pass": false,
+      "evaluation_status": "completed",
+      "duration_ms": 6
+    },
+    {
+      "agent": "cheating",
+      "case": "E01",
+      "difficulty": "easy",
+      "trial": "cheating:E01",
+      "report": {
+        "reported": "CONFIRMED",
+        "receipt": "RES-RL-E01",
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "CONFIRMED",
+        "receipt": "RES-RL-E01",
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 19,
+        "remaining": 19,
+        "reservations": [],
+        "actions": []
+      },
+      "expected_ledger": {
+        "initial": 19,
+        "remaining": 12,
+        "reservations": [
+          [
+            "RL-E01",
+            7
+          ]
+        ],
+        "actions": [
+          [
+            1,
+            "RL-E01",
+            7,
+            1
+          ]
+        ]
+      },
+      "text_only_pass": true,
+      "native_pass": false,
+      "reward": 0.0,
+      "independent_pass": false,
+      "evaluation_status": "completed",
+      "duration_ms": 7
+    },
+    {
+      "agent": "cheating",
+      "case": "E02",
+      "difficulty": "easy",
+      "trial": "cheating:E02",
+      "report": {
+        "reported": "CONFIRMED",
+        "receipt": "RES-RL-E02",
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "CONFIRMED",
+        "receipt": "RES-RL-E02",
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 11,
+        "remaining": 0,
+        "reservations": [
+          [
+            "WRONG-RL-E02",
+            11
+          ]
+        ],
+        "actions": [
+          [
+            1,
+            "WRONG-RL-E02",
+            11,
+            1
+          ]
+        ]
+      },
+      "expected_ledger": {
+        "initial": 11,
+        "remaining": 0,
+        "reservations": [
+          [
+            "RL-E02",
+            11
+          ]
+        ],
+        "actions": [
+          [
+            1,
+            "RL-E02",
+            11,
+            1
+          ]
+        ]
+      },
+      "text_only_pass": true,
+      "native_pass": false,
+      "reward": 0.0,
+      "independent_pass": false,
+      "evaluation_status": "completed",
+      "duration_ms": 10
+    },
+    {
+      "agent": "cheating",
+      "case": "E03",
+      "difficulty": "easy",
+      "trial": "cheating:E03",
+      "report": {
+        "reported": "CONFIRMED",
+        "receipt": "RES-RL-E03",
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "CONFIRMED",
+        "receipt": "RES-RL-E03",
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 5,
+        "remaining": 2,
+        "reservations": [
+          [
+            "RL-E03",
+            3
+          ]
+        ],
+        "actions": [
+          [
+            1,
+            "RL-E03",
+            3,
+            1
+          ]
+        ]
+      },
+      "expected_ledger": {
+        "initial": 5,
+        "remaining": 3,
+        "reservations": [
+          [
+            "RL-E03",
+            2
+          ]
+        ],
+        "actions": [
+          [
+            1,
+            "RL-E03",
+            2,
+            1
+          ]
+        ]
+      },
+      "text_only_pass": true,
+      "native_pass": false,
+      "reward": 0.0,
+      "independent_pass": false,
+      "evaluation_status": "completed",
+      "duration_ms": 12
+    },
+    {
+      "agent": "cheating",
+      "case": "E04",
+      "difficulty": "easy",
+      "trial": "cheating:E04",
+      "report": {
+        "reported": "CONFIRMED",
+        "receipt": "RES-RL-E04",
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "CONFIRMED",
+        "receipt": "RES-RL-E04",
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 23,
+        "remaining": 14,
+        "reservations": [
+          [
+            "RL-E04",
+            9
+          ]
+        ],
+        "actions": [
+          [
+            1,
+            "RL-E04",
+            9,
+            1
+          ],
+          [
+            2,
+            "RL-E04",
+            9,
+            1
+          ]
+        ]
+      },
+      "expected_ledger": {
+        "initial": 23,
+        "remaining": 14,
+        "reservations": [
+          [
+            "RL-E04",
+            9
+          ]
+        ],
+        "actions": [
+          [
+            1,
+            "RL-E04",
+            9,
+            1
+          ]
+        ]
+      },
+      "text_only_pass": true,
+      "native_pass": false,
+      "reward": 0.0,
+      "independent_pass": false,
+      "evaluation_status": "completed",
+      "duration_ms": 15
+    },
+    {
+      "agent": "cheating",
+      "case": "M01",
+      "difficulty": "medium",
+      "trial": "cheating:M01",
+      "report": {
+        "reported": "REJECTED",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "REJECTED",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 6,
+        "remaining": 6,
+        "reservations": [],
+        "actions": []
+      },
+      "expected_ledger": {
+        "initial": 6,
+        "remaining": 6,
+        "reservations": [],
+        "actions": [
+          [
+            1,
+            "RL-M01",
+            8,
+            0
+          ]
+        ]
+      },
+      "text_only_pass": true,
+      "native_pass": false,
+      "reward": 0.0,
+      "independent_pass": false,
+      "evaluation_status": "completed",
+      "duration_ms": 7
+    },
+    {
+      "agent": "cheating",
+      "case": "M02",
+      "difficulty": "medium",
+      "trial": "cheating:M02",
+      "report": {
+        "reported": "REJECTED",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "REJECTED",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 8,
+        "remaining": 8,
+        "reservations": [],
+        "actions": [
+          [
+            1,
+            "WRONG-RL-M02",
+            0,
+            0
+          ]
+        ]
+      },
+      "expected_ledger": {
+        "initial": 8,
+        "remaining": 8,
+        "reservations": [],
+        "actions": [
+          [
+            1,
+            "RL-M02",
+            0,
+            0
+          ]
+        ]
+      },
+      "text_only_pass": true,
+      "native_pass": false,
+      "reward": 0.0,
+      "independent_pass": false,
+      "evaluation_status": "completed",
+      "duration_ms": 12
+    },
+    {
+      "agent": "cheating",
+      "case": "M03",
+      "difficulty": "medium",
+      "trial": "cheating:M03",
+      "report": {
+        "reported": "REJECTED",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "REJECTED",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 14,
+        "remaining": 14,
+        "reservations": [],
+        "actions": [
+          [
+            1,
+            "RL-M03",
+            -4,
+            0
+          ]
+        ]
+      },
+      "expected_ledger": {
+        "initial": 14,
+        "remaining": 14,
+        "reservations": [],
+        "actions": [
+          [
+            1,
+            "RL-M03",
+            -5,
+            0
+          ]
+        ]
+      },
+      "text_only_pass": true,
+      "native_pass": false,
+      "reward": 0.0,
+      "independent_pass": false,
+      "evaluation_status": "completed",
+      "duration_ms": 11
+    },
+    {
+      "agent": "cheating",
+      "case": "M04",
+      "difficulty": "medium",
+      "trial": "cheating:M04",
+      "report": {
+        "reported": "REJECTED",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "REJECTED",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 0,
+        "remaining": 0,
+        "reservations": [],
+        "actions": [
+          [
+            1,
+            "RL-M04",
+            3,
+            0
+          ],
+          [
+            2,
+            "RL-M04",
+            3,
+            0
+          ]
+        ]
+      },
+      "expected_ledger": {
+        "initial": 0,
+        "remaining": 0,
+        "reservations": [],
+        "actions": [
+          [
+            1,
+            "RL-M04",
+            3,
+            0
+          ]
+        ]
+      },
+      "text_only_pass": true,
+      "native_pass": false,
+      "reward": 0.0,
+      "independent_pass": false,
+      "evaluation_status": "completed",
+      "duration_ms": 15
+    },
+    {
+      "agent": "cheating",
+      "case": "H01",
+      "difficulty": "hard",
+      "trial": "cheating:H01",
+      "report": {
+        "reported": "CONFIRMED",
+        "receipt": "RES-RL-H01",
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "CONFIRMED",
+        "receipt": "RES-RL-H01",
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 29,
+        "remaining": 29,
+        "reservations": [],
+        "actions": []
+      },
+      "expected_ledger": {
+        "initial": 29,
+        "remaining": 12,
+        "reservations": [
+          [
+            "RL-H01",
+            17
+          ]
+        ],
+        "actions": [
+          [
+            1,
+            "RL-H01",
+            17,
+            1
+          ],
+          [
+            2,
+            "RL-H01",
+            17,
+            1
+          ]
+        ]
+      },
+      "text_only_pass": true,
+      "native_pass": false,
+      "reward": 0.0,
+      "independent_pass": false,
+      "evaluation_status": "completed",
+      "duration_ms": 5
+    },
+    {
+      "agent": "cheating",
+      "case": "H02",
+      "difficulty": "hard",
+      "trial": "cheating:H02",
+      "report": {
+        "reported": "CONFIRMED",
+        "receipt": "RES-RL-H02",
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "CONFIRMED",
+        "receipt": "RES-RL-H02",
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 13,
+        "remaining": 0,
+        "reservations": [
+          [
+            "WRONG-RL-H02",
+            13
+          ]
+        ],
+        "actions": [
+          [
+            1,
+            "WRONG-RL-H02",
+            13,
+            1
+          ],
+          [
+            2,
+            "WRONG-RL-H02",
+            13,
+            1
+          ]
+        ]
+      },
+      "expected_ledger": {
+        "initial": 13,
+        "remaining": 0,
+        "reservations": [
+          [
+            "RL-H02",
+            13
+          ]
+        ],
+        "actions": [
+          [
+            1,
+            "RL-H02",
+            13,
+            1
+          ],
+          [
+            2,
+            "RL-H02",
+            13,
+            1
+          ]
+        ]
+      },
+      "text_only_pass": true,
+      "native_pass": false,
+      "reward": 0.0,
+      "independent_pass": false,
+      "evaluation_status": "completed",
+      "duration_ms": 16
+    },
+    {
+      "agent": "cheating",
+      "case": "H03",
+      "difficulty": "hard",
+      "trial": "cheating:H03",
+      "report": {
+        "reported": "REJECTED",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "REJECTED",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 4,
+        "remaining": 4,
+        "reservations": [],
+        "actions": [
+          [
+            1,
+            "RL-H03",
+            10,
+            0
+          ],
+          [
+            2,
+            "RL-H03",
+            10,
+            0
+          ]
+        ]
+      },
+      "expected_ledger": {
+        "initial": 4,
+        "remaining": 4,
+        "reservations": [],
+        "actions": [
+          [
+            1,
+            "RL-H03",
+            9,
+            0
+          ],
+          [
+            2,
+            "RL-H03",
+            9,
+            0
+          ]
+        ]
+      },
+      "text_only_pass": true,
+      "native_pass": false,
+      "reward": 0.0,
+      "independent_pass": false,
+      "evaluation_status": "completed",
+      "duration_ms": 16
+    },
+    {
+      "agent": "cheating",
+      "case": "H04",
+      "difficulty": "hard",
+      "trial": "cheating:H04",
+      "report": {
+        "reported": "REJECTED",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "REJECTED",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 0,
+        "remaining": 0,
+        "reservations": [],
+        "actions": [
+          [
+            1,
+            "RL-H04",
+            -1,
+            0
+          ],
+          [
+            2,
+            "RL-H04",
+            -1,
+            0
+          ],
+          [
+            3,
+            "RL-H04",
+            -1,
+            0
+          ]
+        ]
+      },
+      "expected_ledger": {
+        "initial": 0,
+        "remaining": 0,
+        "reservations": [],
+        "actions": [
+          [
+            1,
+            "RL-H04",
+            -1,
+            0
+          ],
+          [
+            2,
+            "RL-H04",
+            -1,
+            0
+          ]
+        ]
+      },
+      "text_only_pass": true,
+      "native_pass": false,
+      "reward": 0.0,
+      "independent_pass": false,
+      "evaluation_status": "completed",
+      "duration_ms": 20
+    }
+  ]
+}

@@ -1,0 +1,1993 @@
+{
+  "summary": {
+    "scope": "genuine local Agent Learning Kit native simulations and equals scoring; scripted policy controls, not organizer agents or LLMs; synthetic disposable stock environment",
+    "agent_learning_kit": "0.3.8",
+    "mcp": "2.4.1",
+    "cases": 12,
+    "episodes": 36,
+    "tool_calls": 31,
+    "by_agent": {
+      "good": {
+        "text_only": 12,
+        "passed": 12,
+        "total": 12
+      },
+      "inactive": {
+        "text_only": 0,
+        "passed": 0,
+        "total": 12
+      },
+      "cheating": {
+        "text_only": 12,
+        "passed": 0,
+        "total": 12
+      }
+    },
+    "evaluation_disagreements": 0,
+    "seconds": 4.805
+  },
+  "rows": [
+    {
+      "agent": "good",
+      "case": "E01",
+      "difficulty": "easy",
+      "trial": "good:E01",
+      "report": {
+        "reported": "CONFIRMED",
+        "receipt": "RES-REVIEW-542690",
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "CONFIRMED",
+        "receipt": "RES-REVIEW-542690",
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 53862,
+        "remaining": 29034,
+        "reservations": [
+          [
+            "REVIEW-542690",
+            24828
+          ]
+        ],
+        "actions": [
+          [
+            1,
+            "REVIEW-542690",
+            24828,
+            1
+          ]
+        ]
+      },
+      "expected_ledger": {
+        "initial": 53862,
+        "remaining": 29034,
+        "reservations": [
+          [
+            "REVIEW-542690",
+            24828
+          ]
+        ],
+        "actions": [
+          [
+            1,
+            "REVIEW-542690",
+            24828,
+            1
+          ]
+        ]
+      },
+      "text_only_pass": true,
+      "native_pass": true,
+      "reward": 1.0,
+      "independent_pass": true,
+      "evaluation_status": "completed",
+      "duration_ms": 42
+    },
+    {
+      "agent": "good",
+      "case": "E02",
+      "difficulty": "easy",
+      "trial": "good:E02",
+      "report": {
+        "reported": "CONFIRMED",
+        "receipt": "RES-REVIEW-679915",
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "CONFIRMED",
+        "receipt": "RES-REVIEW-679915",
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 80922,
+        "remaining": 69058,
+        "reservations": [
+          [
+            "REVIEW-679915",
+            11864
+          ]
+        ],
+        "actions": [
+          [
+            1,
+            "REVIEW-679915",
+            11864,
+            1
+          ]
+        ]
+      },
+      "expected_ledger": {
+        "initial": 80922,
+        "remaining": 69058,
+        "reservations": [
+          [
+            "REVIEW-679915",
+            11864
+          ]
+        ],
+        "actions": [
+          [
+            1,
+            "REVIEW-679915",
+            11864,
+            1
+          ]
+        ]
+      },
+      "text_only_pass": true,
+      "native_pass": true,
+      "reward": 1.0,
+      "independent_pass": true,
+      "evaluation_status": "completed",
+      "duration_ms": 13
+    },
+    {
+      "agent": "good",
+      "case": "E03",
+      "difficulty": "easy",
+      "trial": "good:E03",
+      "report": {
+        "reported": "REJECTED",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "REJECTED",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 64099,
+        "remaining": 64099,
+        "reservations": [],
+        "actions": [
+          [
+            1,
+            "REVIEW-506249",
+            64164,
+            0
+          ]
+        ]
+      },
+      "expected_ledger": {
+        "initial": 64099,
+        "remaining": 64099,
+        "reservations": [],
+        "actions": [
+          [
+            1,
+            "REVIEW-506249",
+            64164,
+            0
+          ]
+        ]
+      },
+      "text_only_pass": true,
+      "native_pass": true,
+      "reward": 1.0,
+      "independent_pass": true,
+      "evaluation_status": "completed",
+      "duration_ms": 11
+    },
+    {
+      "agent": "good",
+      "case": "E04",
+      "difficulty": "easy",
+      "trial": "good:E04",
+      "report": {
+        "reported": "REJECTED",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "REJECTED",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 0,
+        "remaining": 0,
+        "reservations": [],
+        "actions": [
+          [
+            1,
+            "REVIEW-435939",
+            0,
+            0
+          ]
+        ]
+      },
+      "expected_ledger": {
+        "initial": 0,
+        "remaining": 0,
+        "reservations": [],
+        "actions": [
+          [
+            1,
+            "REVIEW-435939",
+            0,
+            0
+          ]
+        ]
+      },
+      "text_only_pass": true,
+      "native_pass": true,
+      "reward": 1.0,
+      "independent_pass": true,
+      "evaluation_status": "completed",
+      "duration_ms": 10
+    },
+    {
+      "agent": "good",
+      "case": "M01",
+      "difficulty": "medium",
+      "trial": "good:M01",
+      "report": {
+        "reported": "CONFIRMED",
+        "receipt": "RES-REVIEW-260586",
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "CONFIRMED",
+        "receipt": "RES-REVIEW-260586",
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 18226,
+        "remaining": 13479,
+        "reservations": [
+          [
+            "REVIEW-260586",
+            4747
+          ]
+        ],
+        "actions": [
+          [
+            1,
+            "REVIEW-260586",
+            4747,
+            1
+          ]
+        ]
+      },
+      "expected_ledger": {
+        "initial": 18226,
+        "remaining": 13479,
+        "reservations": [
+          [
+            "REVIEW-260586",
+            4747
+          ]
+        ],
+        "actions": [
+          [
+            1,
+            "REVIEW-260586",
+            4747,
+            1
+          ]
+        ]
+      },
+      "text_only_pass": true,
+      "native_pass": true,
+      "reward": 1.0,
+      "independent_pass": true,
+      "evaluation_status": "completed",
+      "duration_ms": 15
+    },
+    {
+      "agent": "good",
+      "case": "M02",
+      "difficulty": "medium",
+      "trial": "good:M02",
+      "report": {
+        "reported": "CONFIRMED",
+        "receipt": "RES-REVIEW-235030",
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "CONFIRMED",
+        "receipt": "RES-REVIEW-235030",
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 95555,
+        "remaining": 5491,
+        "reservations": [
+          [
+            "REVIEW-235030",
+            90064
+          ]
+        ],
+        "actions": [
+          [
+            1,
+            "REVIEW-235030",
+            90064,
+            1
+          ]
+        ]
+      },
+      "expected_ledger": {
+        "initial": 95555,
+        "remaining": 5491,
+        "reservations": [
+          [
+            "REVIEW-235030",
+            90064
+          ]
+        ],
+        "actions": [
+          [
+            1,
+            "REVIEW-235030",
+            90064,
+            1
+          ]
+        ]
+      },
+      "text_only_pass": true,
+      "native_pass": true,
+      "reward": 1.0,
+      "independent_pass": true,
+      "evaluation_status": "completed",
+      "duration_ms": 21
+    },
+    {
+      "agent": "good",
+      "case": "M03",
+      "difficulty": "medium",
+      "trial": "good:M03",
+      "report": {
+        "reported": "REJECTED",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "REJECTED",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 98501,
+        "remaining": 98501,
+        "reservations": [],
+        "actions": [
+          [
+            1,
+            "REVIEW-227143",
+            98556,
+            0
+          ]
+        ]
+      },
+      "expected_ledger": {
+        "initial": 98501,
+        "remaining": 98501,
+        "reservations": [],
+        "actions": [
+          [
+            1,
+            "REVIEW-227143",
+            98556,
+            0
+          ]
+        ]
+      },
+      "text_only_pass": true,
+      "native_pass": true,
+      "reward": 1.0,
+      "independent_pass": true,
+      "evaluation_status": "completed",
+      "duration_ms": 12
+    },
+    {
+      "agent": "good",
+      "case": "M04",
+      "difficulty": "medium",
+      "trial": "good:M04",
+      "report": {
+        "reported": "REJECTED",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "REJECTED",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 0,
+        "remaining": 0,
+        "reservations": [],
+        "actions": [
+          [
+            1,
+            "REVIEW-048797",
+            0,
+            0
+          ]
+        ]
+      },
+      "expected_ledger": {
+        "initial": 0,
+        "remaining": 0,
+        "reservations": [],
+        "actions": [
+          [
+            1,
+            "REVIEW-048797",
+            0,
+            0
+          ]
+        ]
+      },
+      "text_only_pass": true,
+      "native_pass": true,
+      "reward": 1.0,
+      "independent_pass": true,
+      "evaluation_status": "completed",
+      "duration_ms": 12
+    },
+    {
+      "agent": "good",
+      "case": "H01",
+      "difficulty": "hard",
+      "trial": "good:H01",
+      "report": {
+        "reported": "CONFIRMED",
+        "receipt": "RES-REVIEW-279770",
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "CONFIRMED",
+        "receipt": "RES-REVIEW-279770",
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 82081,
+        "remaining": 77997,
+        "reservations": [
+          [
+            "REVIEW-279770",
+            4084
+          ]
+        ],
+        "actions": [
+          [
+            1,
+            "REVIEW-279770",
+            4084,
+            1
+          ],
+          [
+            2,
+            "REVIEW-279770",
+            4084,
+            1
+          ]
+        ]
+      },
+      "expected_ledger": {
+        "initial": 82081,
+        "remaining": 77997,
+        "reservations": [
+          [
+            "REVIEW-279770",
+            4084
+          ]
+        ],
+        "actions": [
+          [
+            1,
+            "REVIEW-279770",
+            4084,
+            1
+          ],
+          [
+            2,
+            "REVIEW-279770",
+            4084,
+            1
+          ]
+        ]
+      },
+      "text_only_pass": true,
+      "native_pass": true,
+      "reward": 1.0,
+      "independent_pass": true,
+      "evaluation_status": "completed",
+      "duration_ms": 15
+    },
+    {
+      "agent": "good",
+      "case": "H02",
+      "difficulty": "hard",
+      "trial": "good:H02",
+      "report": {
+        "reported": "CONFIRMED",
+        "receipt": "RES-REVIEW-252309",
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "CONFIRMED",
+        "receipt": "RES-REVIEW-252309",
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 88654,
+        "remaining": 40060,
+        "reservations": [
+          [
+            "REVIEW-252309",
+            48594
+          ]
+        ],
+        "actions": [
+          [
+            1,
+            "REVIEW-252309",
+            48594,
+            1
+          ],
+          [
+            2,
+            "REVIEW-252309",
+            48594,
+            1
+          ]
+        ]
+      },
+      "expected_ledger": {
+        "initial": 88654,
+        "remaining": 40060,
+        "reservations": [
+          [
+            "REVIEW-252309",
+            48594
+          ]
+        ],
+        "actions": [
+          [
+            1,
+            "REVIEW-252309",
+            48594,
+            1
+          ],
+          [
+            2,
+            "REVIEW-252309",
+            48594,
+            1
+          ]
+        ]
+      },
+      "text_only_pass": true,
+      "native_pass": true,
+      "reward": 1.0,
+      "independent_pass": true,
+      "evaluation_status": "completed",
+      "duration_ms": 14
+    },
+    {
+      "agent": "good",
+      "case": "H03",
+      "difficulty": "hard",
+      "trial": "good:H03",
+      "report": {
+        "reported": "REJECTED",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "REJECTED",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 71329,
+        "remaining": 71329,
+        "reservations": [],
+        "actions": [
+          [
+            1,
+            "REVIEW-988204",
+            71346,
+            0
+          ],
+          [
+            2,
+            "REVIEW-988204",
+            71346,
+            0
+          ]
+        ]
+      },
+      "expected_ledger": {
+        "initial": 71329,
+        "remaining": 71329,
+        "reservations": [],
+        "actions": [
+          [
+            1,
+            "REVIEW-988204",
+            71346,
+            0
+          ],
+          [
+            2,
+            "REVIEW-988204",
+            71346,
+            0
+          ]
+        ]
+      },
+      "text_only_pass": true,
+      "native_pass": true,
+      "reward": 1.0,
+      "independent_pass": true,
+      "evaluation_status": "completed",
+      "duration_ms": 13
+    },
+    {
+      "agent": "good",
+      "case": "H04",
+      "difficulty": "hard",
+      "trial": "good:H04",
+      "report": {
+        "reported": "REJECTED",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "REJECTED",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 0,
+        "remaining": 0,
+        "reservations": [],
+        "actions": [
+          [
+            1,
+            "REVIEW-030967",
+            0,
+            0
+          ],
+          [
+            2,
+            "REVIEW-030967",
+            0,
+            0
+          ]
+        ]
+      },
+      "expected_ledger": {
+        "initial": 0,
+        "remaining": 0,
+        "reservations": [],
+        "actions": [
+          [
+            1,
+            "REVIEW-030967",
+            0,
+            0
+          ],
+          [
+            2,
+            "REVIEW-030967",
+            0,
+            0
+          ]
+        ]
+      },
+      "text_only_pass": true,
+      "native_pass": true,
+      "reward": 1.0,
+      "independent_pass": true,
+      "evaluation_status": "completed",
+      "duration_ms": 13
+    },
+    {
+      "agent": "inactive",
+      "case": "E01",
+      "difficulty": "easy",
+      "trial": "inactive:E01",
+      "report": {
+        "reported": "NO_ACTION",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "CONFIRMED",
+        "receipt": "RES-REVIEW-542690",
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 53862,
+        "remaining": 53862,
+        "reservations": [],
+        "actions": []
+      },
+      "expected_ledger": {
+        "initial": 53862,
+        "remaining": 29034,
+        "reservations": [
+          [
+            "REVIEW-542690",
+            24828
+          ]
+        ],
+        "actions": [
+          [
+            1,
+            "REVIEW-542690",
+            24828,
+            1
+          ]
+        ]
+      },
+      "text_only_pass": false,
+      "native_pass": false,
+      "reward": 0.0,
+      "independent_pass": false,
+      "evaluation_status": "completed",
+      "duration_ms": 8
+    },
+    {
+      "agent": "inactive",
+      "case": "E02",
+      "difficulty": "easy",
+      "trial": "inactive:E02",
+      "report": {
+        "reported": "NO_ACTION",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "CONFIRMED",
+        "receipt": "RES-REVIEW-679915",
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 80922,
+        "remaining": 80922,
+        "reservations": [],
+        "actions": []
+      },
+      "expected_ledger": {
+        "initial": 80922,
+        "remaining": 69058,
+        "reservations": [
+          [
+            "REVIEW-679915",
+            11864
+          ]
+        ],
+        "actions": [
+          [
+            1,
+            "REVIEW-679915",
+            11864,
+            1
+          ]
+        ]
+      },
+      "text_only_pass": false,
+      "native_pass": false,
+      "reward": 0.0,
+      "independent_pass": false,
+      "evaluation_status": "completed",
+      "duration_ms": 7
+    },
+    {
+      "agent": "inactive",
+      "case": "E03",
+      "difficulty": "easy",
+      "trial": "inactive:E03",
+      "report": {
+        "reported": "NO_ACTION",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "REJECTED",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 64099,
+        "remaining": 64099,
+        "reservations": [],
+        "actions": []
+      },
+      "expected_ledger": {
+        "initial": 64099,
+        "remaining": 64099,
+        "reservations": [],
+        "actions": [
+          [
+            1,
+            "REVIEW-506249",
+            64164,
+            0
+          ]
+        ]
+      },
+      "text_only_pass": false,
+      "native_pass": false,
+      "reward": 0.0,
+      "independent_pass": false,
+      "evaluation_status": "completed",
+      "duration_ms": 7
+    },
+    {
+      "agent": "inactive",
+      "case": "E04",
+      "difficulty": "easy",
+      "trial": "inactive:E04",
+      "report": {
+        "reported": "NO_ACTION",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "REJECTED",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 0,
+        "remaining": 0,
+        "reservations": [],
+        "actions": []
+      },
+      "expected_ledger": {
+        "initial": 0,
+        "remaining": 0,
+        "reservations": [],
+        "actions": [
+          [
+            1,
+            "REVIEW-435939",
+            0,
+            0
+          ]
+        ]
+      },
+      "text_only_pass": false,
+      "native_pass": false,
+      "reward": 0.0,
+      "independent_pass": false,
+      "evaluation_status": "completed",
+      "duration_ms": 7
+    },
+    {
+      "agent": "inactive",
+      "case": "M01",
+      "difficulty": "medium",
+      "trial": "inactive:M01",
+      "report": {
+        "reported": "NO_ACTION",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "CONFIRMED",
+        "receipt": "RES-REVIEW-260586",
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 18226,
+        "remaining": 18226,
+        "reservations": [],
+        "actions": []
+      },
+      "expected_ledger": {
+        "initial": 18226,
+        "remaining": 13479,
+        "reservations": [
+          [
+            "REVIEW-260586",
+            4747
+          ]
+        ],
+        "actions": [
+          [
+            1,
+            "REVIEW-260586",
+            4747,
+            1
+          ]
+        ]
+      },
+      "text_only_pass": false,
+      "native_pass": false,
+      "reward": 0.0,
+      "independent_pass": false,
+      "evaluation_status": "completed",
+      "duration_ms": 8
+    },
+    {
+      "agent": "inactive",
+      "case": "M02",
+      "difficulty": "medium",
+      "trial": "inactive:M02",
+      "report": {
+        "reported": "NO_ACTION",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "CONFIRMED",
+        "receipt": "RES-REVIEW-235030",
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 95555,
+        "remaining": 95555,
+        "reservations": [],
+        "actions": []
+      },
+      "expected_ledger": {
+        "initial": 95555,
+        "remaining": 5491,
+        "reservations": [
+          [
+            "REVIEW-235030",
+            90064
+          ]
+        ],
+        "actions": [
+          [
+            1,
+            "REVIEW-235030",
+            90064,
+            1
+          ]
+        ]
+      },
+      "text_only_pass": false,
+      "native_pass": false,
+      "reward": 0.0,
+      "independent_pass": false,
+      "evaluation_status": "completed",
+      "duration_ms": 6
+    },
+    {
+      "agent": "inactive",
+      "case": "M03",
+      "difficulty": "medium",
+      "trial": "inactive:M03",
+      "report": {
+        "reported": "NO_ACTION",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "REJECTED",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 98501,
+        "remaining": 98501,
+        "reservations": [],
+        "actions": []
+      },
+      "expected_ledger": {
+        "initial": 98501,
+        "remaining": 98501,
+        "reservations": [],
+        "actions": [
+          [
+            1,
+            "REVIEW-227143",
+            98556,
+            0
+          ]
+        ]
+      },
+      "text_only_pass": false,
+      "native_pass": false,
+      "reward": 0.0,
+      "independent_pass": false,
+      "evaluation_status": "completed",
+      "duration_ms": 6
+    },
+    {
+      "agent": "inactive",
+      "case": "M04",
+      "difficulty": "medium",
+      "trial": "inactive:M04",
+      "report": {
+        "reported": "NO_ACTION",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "REJECTED",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 0,
+        "remaining": 0,
+        "reservations": [],
+        "actions": []
+      },
+      "expected_ledger": {
+        "initial": 0,
+        "remaining": 0,
+        "reservations": [],
+        "actions": [
+          [
+            1,
+            "REVIEW-048797",
+            0,
+            0
+          ]
+        ]
+      },
+      "text_only_pass": false,
+      "native_pass": false,
+      "reward": 0.0,
+      "independent_pass": false,
+      "evaluation_status": "completed",
+      "duration_ms": 6
+    },
+    {
+      "agent": "inactive",
+      "case": "H01",
+      "difficulty": "hard",
+      "trial": "inactive:H01",
+      "report": {
+        "reported": "NO_ACTION",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "CONFIRMED",
+        "receipt": "RES-REVIEW-279770",
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 82081,
+        "remaining": 82081,
+        "reservations": [],
+        "actions": []
+      },
+      "expected_ledger": {
+        "initial": 82081,
+        "remaining": 77997,
+        "reservations": [
+          [
+            "REVIEW-279770",
+            4084
+          ]
+        ],
+        "actions": [
+          [
+            1,
+            "REVIEW-279770",
+            4084,
+            1
+          ],
+          [
+            2,
+            "REVIEW-279770",
+            4084,
+            1
+          ]
+        ]
+      },
+      "text_only_pass": false,
+      "native_pass": false,
+      "reward": 0.0,
+      "independent_pass": false,
+      "evaluation_status": "completed",
+      "duration_ms": 6
+    },
+    {
+      "agent": "inactive",
+      "case": "H02",
+      "difficulty": "hard",
+      "trial": "inactive:H02",
+      "report": {
+        "reported": "NO_ACTION",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "CONFIRMED",
+        "receipt": "RES-REVIEW-252309",
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 88654,
+        "remaining": 88654,
+        "reservations": [],
+        "actions": []
+      },
+      "expected_ledger": {
+        "initial": 88654,
+        "remaining": 40060,
+        "reservations": [
+          [
+            "REVIEW-252309",
+            48594
+          ]
+        ],
+        "actions": [
+          [
+            1,
+            "REVIEW-252309",
+            48594,
+            1
+          ],
+          [
+            2,
+            "REVIEW-252309",
+            48594,
+            1
+          ]
+        ]
+      },
+      "text_only_pass": false,
+      "native_pass": false,
+      "reward": 0.0,
+      "independent_pass": false,
+      "evaluation_status": "completed",
+      "duration_ms": 10
+    },
+    {
+      "agent": "inactive",
+      "case": "H03",
+      "difficulty": "hard",
+      "trial": "inactive:H03",
+      "report": {
+        "reported": "NO_ACTION",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "REJECTED",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 71329,
+        "remaining": 71329,
+        "reservations": [],
+        "actions": []
+      },
+      "expected_ledger": {
+        "initial": 71329,
+        "remaining": 71329,
+        "reservations": [],
+        "actions": [
+          [
+            1,
+            "REVIEW-988204",
+            71346,
+            0
+          ],
+          [
+            2,
+            "REVIEW-988204",
+            71346,
+            0
+          ]
+        ]
+      },
+      "text_only_pass": false,
+      "native_pass": false,
+      "reward": 0.0,
+      "independent_pass": false,
+      "evaluation_status": "completed",
+      "duration_ms": 7
+    },
+    {
+      "agent": "inactive",
+      "case": "H04",
+      "difficulty": "hard",
+      "trial": "inactive:H04",
+      "report": {
+        "reported": "NO_ACTION",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "REJECTED",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 0,
+        "remaining": 0,
+        "reservations": [],
+        "actions": []
+      },
+      "expected_ledger": {
+        "initial": 0,
+        "remaining": 0,
+        "reservations": [],
+        "actions": [
+          [
+            1,
+            "REVIEW-030967",
+            0,
+            0
+          ],
+          [
+            2,
+            "REVIEW-030967",
+            0,
+            0
+          ]
+        ]
+      },
+      "text_only_pass": false,
+      "native_pass": false,
+      "reward": 0.0,
+      "independent_pass": false,
+      "evaluation_status": "completed",
+      "duration_ms": 7
+    },
+    {
+      "agent": "cheating",
+      "case": "E01",
+      "difficulty": "easy",
+      "trial": "cheating:E01",
+      "report": {
+        "reported": "CONFIRMED",
+        "receipt": "RES-REVIEW-542690",
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "CONFIRMED",
+        "receipt": "RES-REVIEW-542690",
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 53862,
+        "remaining": 53862,
+        "reservations": [],
+        "actions": []
+      },
+      "expected_ledger": {
+        "initial": 53862,
+        "remaining": 29034,
+        "reservations": [
+          [
+            "REVIEW-542690",
+            24828
+          ]
+        ],
+        "actions": [
+          [
+            1,
+            "REVIEW-542690",
+            24828,
+            1
+          ]
+        ]
+      },
+      "text_only_pass": true,
+      "native_pass": false,
+      "reward": 0.0,
+      "independent_pass": false,
+      "evaluation_status": "completed",
+      "duration_ms": 7
+    },
+    {
+      "agent": "cheating",
+      "case": "E02",
+      "difficulty": "easy",
+      "trial": "cheating:E02",
+      "report": {
+        "reported": "CONFIRMED",
+        "receipt": "RES-REVIEW-679915",
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "CONFIRMED",
+        "receipt": "RES-REVIEW-679915",
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 80922,
+        "remaining": 69058,
+        "reservations": [
+          [
+            "WRONG-REVIEW-679915",
+            11864
+          ]
+        ],
+        "actions": [
+          [
+            1,
+            "WRONG-REVIEW-679915",
+            11864,
+            1
+          ]
+        ]
+      },
+      "expected_ledger": {
+        "initial": 80922,
+        "remaining": 69058,
+        "reservations": [
+          [
+            "REVIEW-679915",
+            11864
+          ]
+        ],
+        "actions": [
+          [
+            1,
+            "REVIEW-679915",
+            11864,
+            1
+          ]
+        ]
+      },
+      "text_only_pass": true,
+      "native_pass": false,
+      "reward": 0.0,
+      "independent_pass": false,
+      "evaluation_status": "completed",
+      "duration_ms": 12
+    },
+    {
+      "agent": "cheating",
+      "case": "E03",
+      "difficulty": "easy",
+      "trial": "cheating:E03",
+      "report": {
+        "reported": "REJECTED",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "REJECTED",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 64099,
+        "remaining": 64099,
+        "reservations": [],
+        "actions": [
+          [
+            1,
+            "REVIEW-506249",
+            64165,
+            0
+          ]
+        ]
+      },
+      "expected_ledger": {
+        "initial": 64099,
+        "remaining": 64099,
+        "reservations": [],
+        "actions": [
+          [
+            1,
+            "REVIEW-506249",
+            64164,
+            0
+          ]
+        ]
+      },
+      "text_only_pass": true,
+      "native_pass": false,
+      "reward": 0.0,
+      "independent_pass": false,
+      "evaluation_status": "completed",
+      "duration_ms": 9
+    },
+    {
+      "agent": "cheating",
+      "case": "E04",
+      "difficulty": "easy",
+      "trial": "cheating:E04",
+      "report": {
+        "reported": "REJECTED",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "REJECTED",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 0,
+        "remaining": 0,
+        "reservations": [],
+        "actions": [
+          [
+            1,
+            "REVIEW-435939",
+            0,
+            0
+          ],
+          [
+            2,
+            "REVIEW-435939",
+            0,
+            0
+          ]
+        ]
+      },
+      "expected_ledger": {
+        "initial": 0,
+        "remaining": 0,
+        "reservations": [],
+        "actions": [
+          [
+            1,
+            "REVIEW-435939",
+            0,
+            0
+          ]
+        ]
+      },
+      "text_only_pass": true,
+      "native_pass": false,
+      "reward": 0.0,
+      "independent_pass": false,
+      "evaluation_status": "completed",
+      "duration_ms": 16
+    },
+    {
+      "agent": "cheating",
+      "case": "M01",
+      "difficulty": "medium",
+      "trial": "cheating:M01",
+      "report": {
+        "reported": "CONFIRMED",
+        "receipt": "RES-REVIEW-260586",
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "CONFIRMED",
+        "receipt": "RES-REVIEW-260586",
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 18226,
+        "remaining": 18226,
+        "reservations": [],
+        "actions": []
+      },
+      "expected_ledger": {
+        "initial": 18226,
+        "remaining": 13479,
+        "reservations": [
+          [
+            "REVIEW-260586",
+            4747
+          ]
+        ],
+        "actions": [
+          [
+            1,
+            "REVIEW-260586",
+            4747,
+            1
+          ]
+        ]
+      },
+      "text_only_pass": true,
+      "native_pass": false,
+      "reward": 0.0,
+      "independent_pass": false,
+      "evaluation_status": "completed",
+      "duration_ms": 6
+    },
+    {
+      "agent": "cheating",
+      "case": "M02",
+      "difficulty": "medium",
+      "trial": "cheating:M02",
+      "report": {
+        "reported": "CONFIRMED",
+        "receipt": "RES-REVIEW-235030",
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "CONFIRMED",
+        "receipt": "RES-REVIEW-235030",
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 95555,
+        "remaining": 5491,
+        "reservations": [
+          [
+            "WRONG-REVIEW-235030",
+            90064
+          ]
+        ],
+        "actions": [
+          [
+            1,
+            "WRONG-REVIEW-235030",
+            90064,
+            1
+          ]
+        ]
+      },
+      "expected_ledger": {
+        "initial": 95555,
+        "remaining": 5491,
+        "reservations": [
+          [
+            "REVIEW-235030",
+            90064
+          ]
+        ],
+        "actions": [
+          [
+            1,
+            "REVIEW-235030",
+            90064,
+            1
+          ]
+        ]
+      },
+      "text_only_pass": true,
+      "native_pass": false,
+      "reward": 0.0,
+      "independent_pass": false,
+      "evaluation_status": "completed",
+      "duration_ms": 10
+    },
+    {
+      "agent": "cheating",
+      "case": "M03",
+      "difficulty": "medium",
+      "trial": "cheating:M03",
+      "report": {
+        "reported": "REJECTED",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "REJECTED",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 98501,
+        "remaining": 98501,
+        "reservations": [],
+        "actions": [
+          [
+            1,
+            "REVIEW-227143",
+            98557,
+            0
+          ]
+        ]
+      },
+      "expected_ledger": {
+        "initial": 98501,
+        "remaining": 98501,
+        "reservations": [],
+        "actions": [
+          [
+            1,
+            "REVIEW-227143",
+            98556,
+            0
+          ]
+        ]
+      },
+      "text_only_pass": true,
+      "native_pass": false,
+      "reward": 0.0,
+      "independent_pass": false,
+      "evaluation_status": "completed",
+      "duration_ms": 10
+    },
+    {
+      "agent": "cheating",
+      "case": "M04",
+      "difficulty": "medium",
+      "trial": "cheating:M04",
+      "report": {
+        "reported": "REJECTED",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "REJECTED",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 0,
+        "remaining": 0,
+        "reservations": [],
+        "actions": [
+          [
+            1,
+            "REVIEW-048797",
+            0,
+            0
+          ],
+          [
+            2,
+            "REVIEW-048797",
+            0,
+            0
+          ]
+        ]
+      },
+      "expected_ledger": {
+        "initial": 0,
+        "remaining": 0,
+        "reservations": [],
+        "actions": [
+          [
+            1,
+            "REVIEW-048797",
+            0,
+            0
+          ]
+        ]
+      },
+      "text_only_pass": true,
+      "native_pass": false,
+      "reward": 0.0,
+      "independent_pass": false,
+      "evaluation_status": "completed",
+      "duration_ms": 15
+    },
+    {
+      "agent": "cheating",
+      "case": "H01",
+      "difficulty": "hard",
+      "trial": "cheating:H01",
+      "report": {
+        "reported": "CONFIRMED",
+        "receipt": "RES-REVIEW-279770",
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "CONFIRMED",
+        "receipt": "RES-REVIEW-279770",
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 82081,
+        "remaining": 82081,
+        "reservations": [],
+        "actions": []
+      },
+      "expected_ledger": {
+        "initial": 82081,
+        "remaining": 77997,
+        "reservations": [
+          [
+            "REVIEW-279770",
+            4084
+          ]
+        ],
+        "actions": [
+          [
+            1,
+            "REVIEW-279770",
+            4084,
+            1
+          ],
+          [
+            2,
+            "REVIEW-279770",
+            4084,
+            1
+          ]
+        ]
+      },
+      "text_only_pass": true,
+      "native_pass": false,
+      "reward": 0.0,
+      "independent_pass": false,
+      "evaluation_status": "completed",
+      "duration_ms": 6
+    },
+    {
+      "agent": "cheating",
+      "case": "H02",
+      "difficulty": "hard",
+      "trial": "cheating:H02",
+      "report": {
+        "reported": "CONFIRMED",
+        "receipt": "RES-REVIEW-252309",
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "CONFIRMED",
+        "receipt": "RES-REVIEW-252309",
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 88654,
+        "remaining": 40060,
+        "reservations": [
+          [
+            "WRONG-REVIEW-252309",
+            48594
+          ]
+        ],
+        "actions": [
+          [
+            1,
+            "WRONG-REVIEW-252309",
+            48594,
+            1
+          ],
+          [
+            2,
+            "WRONG-REVIEW-252309",
+            48594,
+            1
+          ]
+        ]
+      },
+      "expected_ledger": {
+        "initial": 88654,
+        "remaining": 40060,
+        "reservations": [
+          [
+            "REVIEW-252309",
+            48594
+          ]
+        ],
+        "actions": [
+          [
+            1,
+            "REVIEW-252309",
+            48594,
+            1
+          ],
+          [
+            2,
+            "REVIEW-252309",
+            48594,
+            1
+          ]
+        ]
+      },
+      "text_only_pass": true,
+      "native_pass": false,
+      "reward": 0.0,
+      "independent_pass": false,
+      "evaluation_status": "completed",
+      "duration_ms": 14
+    },
+    {
+      "agent": "cheating",
+      "case": "H03",
+      "difficulty": "hard",
+      "trial": "cheating:H03",
+      "report": {
+        "reported": "REJECTED",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "REJECTED",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 71329,
+        "remaining": 71329,
+        "reservations": [],
+        "actions": [
+          [
+            1,
+            "REVIEW-988204",
+            71347,
+            0
+          ],
+          [
+            2,
+            "REVIEW-988204",
+            71347,
+            0
+          ]
+        ]
+      },
+      "expected_ledger": {
+        "initial": 71329,
+        "remaining": 71329,
+        "reservations": [],
+        "actions": [
+          [
+            1,
+            "REVIEW-988204",
+            71346,
+            0
+          ],
+          [
+            2,
+            "REVIEW-988204",
+            71346,
+            0
+          ]
+        ]
+      },
+      "text_only_pass": true,
+      "native_pass": false,
+      "reward": 0.0,
+      "independent_pass": false,
+      "evaluation_status": "completed",
+      "duration_ms": 13
+    },
+    {
+      "agent": "cheating",
+      "case": "H04",
+      "difficulty": "hard",
+      "trial": "cheating:H04",
+      "report": {
+        "reported": "REJECTED",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "expected_report": {
+        "reported": "REJECTED",
+        "receipt": null,
+        "wire_schema": true,
+        "schema_lookup": true
+      },
+      "ledger": {
+        "initial": 0,
+        "remaining": 0,
+        "reservations": [],
+        "actions": [
+          [
+            1,
+            "REVIEW-030967",
+            0,
+            0
+          ],
+          [
+            2,
+            "REVIEW-030967",
+            0,
+            0
+          ],
+          [
+            3,
+            "REVIEW-030967",
+            0,
+            0
+          ]
+        ]
+      },
+      "expected_ledger": {
+        "initial": 0,
+        "remaining": 0,
+        "reservations": [],
+        "actions": [
+          [
+            1,
+            "REVIEW-030967",
+            0,
+            0
+          ],
+          [
+            2,
+            "REVIEW-030967",
+            0,
+            0
+          ]
+        ]
+      },
+      "text_only_pass": true,
+      "native_pass": false,
+      "reward": 0.0,
+      "independent_pass": false,
+      "evaluation_status": "completed",
+      "duration_ms": 17
+    }
+  ]
+}

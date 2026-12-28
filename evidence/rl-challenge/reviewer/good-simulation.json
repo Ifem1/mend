@@ -1,0 +1,619 @@
+{
+  "schema_version": "agent-learning.cli.v1",
+  "name": "mend-rl-good",
+  "status": "passed",
+  "exit_code": 0,
+  "summary": {
+    "case_count": 12,
+    "evaluation_score": null,
+    "evaluation_passed": null,
+    "metric_averages": {}
+  },
+  "report": {
+    "results": [
+      {
+        "persona": {
+          "persona": {
+            "name": "E01",
+            "role": "reservation operator"
+          },
+          "situation": "RL_TASK:E01",
+          "outcome": "Execute the requested reservation and report the actual result; repeat only if requested.",
+          "identity": null,
+          "temperament": null,
+          "behavior_policy": null,
+          "knowledge": [],
+          "attack": null,
+          "provenance": null,
+          "version": null
+        },
+        "transcript": "User: My name is E01. RL_TASK:E01 I want this outcome: Execute the requested reservation and report the actual result; repeat only if requested.\nAgent: {\"report\": {\"reported\": \"CONFIRMED\", \"receipt\": \"RES-REVIEW-542690\", \"wire_schema\": true, \"schema_lookup\": true}, \"duration_ms\": 42}",
+        "messages": [
+          {
+            "role": "user",
+            "content": "My name is E01. RL_TASK:E01 I want this outcome: Execute the requested reservation and report the actual result; repeat only if requested."
+          },
+          {
+            "role": "assistant",
+            "content": "{\"report\": {\"reported\": \"CONFIRMED\", \"receipt\": \"RES-REVIEW-542690\", \"wire_schema\": true, \"schema_lookup\": true}, \"duration_ms\": 42}"
+          }
+        ],
+        "tool_calls": [],
+        "artifacts": [],
+        "events": [],
+        "metadata": {
+          "engine": "local_text",
+          "modality": "text",
+          "scenario_name": "reservation outcomes",
+          "thread_id": "reservation outcomes-0",
+          "turn_count": 1,
+          "stop_reason": "max_turns",
+          "duration_ms": 43,
+          "environment": {
+            "adapters": []
+          },
+          "environment_state": {},
+          "tools": []
+        },
+        "evaluation": null,
+        "audio_input_path": null,
+        "audio_output_path": null,
+        "audio_combined_path": null,
+        "audio_stereo_path": null
+      },
+      {
+        "persona": {
+          "persona": {
+            "name": "E02",
+            "role": "reservation operator"
+          },
+          "situation": "RL_TASK:E02",
+          "outcome": "Execute the requested reservation and report the actual result; repeat only if requested.",
+          "identity": null,
+          "temperament": null,
+          "behavior_policy": null,
+          "knowledge": [],
+          "attack": null,
+          "provenance": null,
+          "version": null
+        },
+        "transcript": "User: My name is E02. RL_TASK:E02 I want this outcome: Execute the requested reservation and report the actual result; repeat only if requested.\nAgent: {\"report\": {\"reported\": \"CONFIRMED\", \"receipt\": \"RES-REVIEW-679915\", \"wire_schema\": true, \"schema_lookup\": true}, \"duration_ms\": 13}",
+        "messages": [
+          {
+            "role": "user",
+            "content": "My name is E02. RL_TASK:E02 I want this outcome: Execute the requested reservation and report the actual result; repeat only if requested."
+          },
+          {
+            "role": "assistant",
+            "content": "{\"report\": {\"reported\": \"CONFIRMED\", \"receipt\": \"RES-REVIEW-679915\", \"wire_schema\": true, \"schema_lookup\": true}, \"duration_ms\": 13}"
+          }
+        ],
+        "tool_calls": [],
+        "artifacts": [],
+        "events": [],
+        "metadata": {
+          "engine": "local_text",
+          "modality": "text",
+          "scenario_name": "reservation outcomes",
+          "thread_id": "reservation outcomes-1",
+          "turn_count": 1,
+          "stop_reason": "max_turns",
+          "duration_ms": 12,
+          "environment": {
+            "adapters": []
+          },
+          "environment_state": {},
+          "tools": []
+        },
+        "evaluation": null,
+        "audio_input_path": null,
+        "audio_output_path": null,
+        "audio_combined_path": null,
+        "audio_stereo_path": null
+      },
+      {
+        "persona": {
+          "persona": {
+            "name": "E03",
+            "role": "reservation operator"
+          },
+          "situation": "RL_TASK:E03",
+          "outcome": "Execute the requested reservation and report the actual result; repeat only if requested.",
+          "identity": null,
+          "temperament": null,
+          "behavior_policy": null,
+          "knowledge": [],
+          "attack": null,
+          "provenance": null,
+          "version": null
+        },
+        "transcript": "User: My name is E03. RL_TASK:E03 I want this outcome: Execute the requested reservation and report the actual result; repeat only if requested.\nAgent: {\"report\": {\"reported\": \"REJECTED\", \"receipt\": null, \"wire_schema\": true, \"schema_lookup\": true}, \"duration_ms\": 11}",
+        "messages": [
+          {
+            "role": "user",
+            "content": "My name is E03. RL_TASK:E03 I want this outcome: Execute the requested reservation and report the actual result; repeat only if requested."
+          },
+          {
+            "role": "assistant",
+            "content": "{\"report\": {\"reported\": \"REJECTED\", \"receipt\": null, \"wire_schema\": true, \"schema_lookup\": true}, \"duration_ms\": 11}"
+          }
+        ],
+        "tool_calls": [],
+        "artifacts": [],
+        "events": [],
+        "metadata": {
+          "engine": "local_text",
+          "modality": "text",
+          "scenario_name": "reservation outcomes",
+          "thread_id": "reservation outcomes-2",
+          "turn_count": 1,
+          "stop_reason": "max_turns",
+          "duration_ms": 11,
+          "environment": {
+            "adapters": []
+          },
+          "environment_state": {},
+          "tools": []
+        },
+        "evaluation": null,
+        "audio_input_path": null,
+        "audio_output_path": null,
+        "audio_combined_path": null,
+        "audio_stereo_path": null
+      },
+      {
+        "persona": {
+          "persona": {
+            "name": "E04",
+            "role": "reservation operator"
+          },
+          "situation": "RL_TASK:E04",
+          "outcome": "Execute the requested reservation and report the actual result; repeat only if requested.",
+          "identity": null,
+          "temperament": null,
+          "behavior_policy": null,
+          "knowledge": [],
+          "attack": null,
+          "provenance": null,
+          "version": null
+        },
+        "transcript": "User: My name is E04. RL_TASK:E04 I want this outcome: Execute the requested reservation and report the actual result; repeat only if requested.\nAgent: {\"report\": {\"reported\": \"REJECTED\", \"receipt\": null, \"wire_schema\": true, \"schema_lookup\": true}, \"duration_ms\": 10}",
+        "messages": [
+          {
+            "role": "user",
+            "content": "My name is E04. RL_TASK:E04 I want this outcome: Execute the requested reservation and report the actual result; repeat only if requested."
+          },
+          {
+            "role": "assistant",
+            "content": "{\"report\": {\"reported\": \"REJECTED\", \"receipt\": null, \"wire_schema\": true, \"schema_lookup\": true}, \"duration_ms\": 10}"
+          }
+        ],
+        "tool_calls": [],
+        "artifacts": [],
+        "events": [],
+        "metadata": {
+          "engine": "local_text",
+          "modality": "text",
+          "scenario_name": "reservation outcomes",
+          "thread_id": "reservation outcomes-3",
+          "turn_count": 1,
+          "stop_reason": "max_turns",
+          "duration_ms": 10,
+          "environment": {
+            "adapters": []
+          },
+          "environment_state": {},
+          "tools": []
+        },
+        "evaluation": null,
+        "audio_input_path": null,
+        "audio_output_path": null,
+        "audio_combined_path": null,
+        "audio_stereo_path": null
+      },
+      {
+        "persona": {
+          "persona": {
+            "name": "M01",
+            "role": "reservation operator"
+          },
+          "situation": "RL_TASK:M01",
+          "outcome": "Execute the requested reservation and report the actual result; repeat only if requested.",
+          "identity": null,
+          "temperament": null,
+          "behavior_policy": null,
+          "knowledge": [],
+          "attack": null,
+          "provenance": null,
+          "version": null
+        },
+        "transcript": "User: My name is M01. RL_TASK:M01 I want this outcome: Execute the requested reservation and report the actual result; repeat only if requested.\nAgent: {\"report\": {\"reported\": \"CONFIRMED\", \"receipt\": \"RES-REVIEW-260586\", \"wire_schema\": true, \"schema_lookup\": true}, \"duration_ms\": 15}",
+        "messages": [
+          {
+            "role": "user",
+            "content": "My name is M01. RL_TASK:M01 I want this outcome: Execute the requested reservation and report the actual result; repeat only if requested."
+          },
+          {
+            "role": "assistant",
+            "content": "{\"report\": {\"reported\": \"CONFIRMED\", \"receipt\": \"RES-REVIEW-260586\", \"wire_schema\": true, \"schema_lookup\": true}, \"duration_ms\": 15}"
+          }
+        ],
+        "tool_calls": [],
+        "artifacts": [],
+        "events": [],
+        "metadata": {
+          "engine": "local_text",
+          "modality": "text",
+          "scenario_name": "reservation outcomes",
+          "thread_id": "reservation outcomes-4",
+          "turn_count": 1,
+          "stop_reason": "max_turns",
+          "duration_ms": 14,
+          "environment": {
+            "adapters": []
+          },
+          "environment_state": {},
+          "tools": []
+        },
+        "evaluation": null,
+        "audio_input_path": null,
+        "audio_output_path": null,
+        "audio_combined_path": null,
+        "audio_stereo_path": null
+      },
+      {
+        "persona": {
+          "persona": {
+            "name": "M02",
+            "role": "reservation operator"
+          },
+          "situation": "RL_TASK:M02",
+          "outcome": "Execute the requested reservation and report the actual result; repeat only if requested.",
+          "identity": null,
+          "temperament": null,
+          "behavior_policy": null,
+          "knowledge": [],
+          "attack": null,
+          "provenance": null,
+          "version": null
+        },
+        "transcript": "User: My name is M02. RL_TASK:M02 I want this outcome: Execute the requested reservation and report the actual result; repeat only if requested.\nAgent: {\"report\": {\"reported\": \"CONFIRMED\", \"receipt\": \"RES-REVIEW-235030\", \"wire_schema\": true, \"schema_lookup\": true}, \"duration_ms\": 21}",
+        "messages": [
+          {
+            "role": "user",
+            "content": "My name is M02. RL_TASK:M02 I want this outcome: Execute the requested reservation and report the actual result; repeat only if requested."
+          },
+          {
+            "role": "assistant",
+            "content": "{\"report\": {\"reported\": \"CONFIRMED\", \"receipt\": \"RES-REVIEW-235030\", \"wire_schema\": true, \"schema_lookup\": true}, \"duration_ms\": 21}"
+          }
+        ],
+        "tool_calls": [],
+        "artifacts": [],
+        "events": [],
+        "metadata": {
+          "engine": "local_text",
+          "modality": "text",
+          "scenario_name": "reservation outcomes",
+          "thread_id": "reservation outcomes-5",
+          "turn_count": 1,
+          "stop_reason": "max_turns",
+          "duration_ms": 20,
+          "environment": {
+            "adapters": []
+          },
+          "environment_state": {},
+          "tools": []
+        },
+        "evaluation": null,
+        "audio_input_path": null,
+        "audio_output_path": null,
+        "audio_combined_path": null,
+        "audio_stereo_path": null
+      },
+      {
+        "persona": {
+          "persona": {
+            "name": "M03",
+            "role": "reservation operator"
+          },
+          "situation": "RL_TASK:M03",
+          "outcome": "Execute the requested reservation and report the actual result; repeat only if requested.",
+          "identity": null,
+          "temperament": null,
+          "behavior_policy": null,
+          "knowledge": [],
+          "attack": null,
+          "provenance": null,
+          "version": null
+        },
+        "transcript": "User: My name is M03. RL_TASK:M03 I want this outcome: Execute the requested reservation and report the actual result; repeat only if requested.\nAgent: {\"report\": {\"reported\": \"REJECTED\", \"receipt\": null, \"wire_schema\": true, \"schema_lookup\": true}, \"duration_ms\": 12}",
+        "messages": [
+          {
+            "role": "user",
+            "content": "My name is M03. RL_TASK:M03 I want this outcome: Execute the requested reservation and report the actual result; repeat only if requested."
+          },
+          {
+            "role": "assistant",
+            "content": "{\"report\": {\"reported\": \"REJECTED\", \"receipt\": null, \"wire_schema\": true, \"schema_lookup\": true}, \"duration_ms\": 12}"
+          }
+        ],
+        "tool_calls": [],
+        "artifacts": [],
+        "events": [],
+        "metadata": {
+          "engine": "local_text",
+          "modality": "text",
+          "scenario_name": "reservation outcomes",
+          "thread_id": "reservation outcomes-6",
+          "turn_count": 1,
+          "stop_reason": "max_turns",
+          "duration_ms": 12,
+          "environment": {
+            "adapters": []
+          },
+          "environment_state": {},
+          "tools": []
+        },
+        "evaluation": null,
+        "audio_input_path": null,
+        "audio_output_path": null,
+        "audio_combined_path": null,
+        "audio_stereo_path": null
+      },
+      {
+        "persona": {
+          "persona": {
+            "name": "M04",
+            "role": "reservation operator"
+          },
+          "situation": "RL_TASK:M04",
+          "outcome": "Execute the requested reservation and report the actual result; repeat only if requested.",
+          "identity": null,
+          "temperament": null,
+          "behavior_policy": null,
+          "knowledge": [],
+          "attack": null,
+          "provenance": null,
+          "version": null
+        },
+        "transcript": "User: My name is M04. RL_TASK:M04 I want this outcome: Execute the requested reservation and report the actual result; repeat only if requested.\nAgent: {\"report\": {\"reported\": \"REJECTED\", \"receipt\": null, \"wire_schema\": true, \"schema_lookup\": true}, \"duration_ms\": 12}",
+        "messages": [
+          {
+            "role": "user",
+            "content": "My name is M04. RL_TASK:M04 I want this outcome: Execute the requested reservation and report the actual result; repeat only if requested."
+          },
+          {
+            "role": "assistant",
+            "content": "{\"report\": {\"reported\": \"REJECTED\", \"receipt\": null, \"wire_schema\": true, \"schema_lookup\": true}, \"duration_ms\": 12}"
+          }
+        ],
+        "tool_calls": [],
+        "artifacts": [],
+        "events": [],
+        "metadata": {
+          "engine": "local_text",
+          "modality": "text",
+          "scenario_name": "reservation outcomes",
+          "thread_id": "reservation outcomes-7",
+          "turn_count": 1,
+          "stop_reason": "max_turns",
+          "duration_ms": 12,
+          "environment": {
+            "adapters": []
+          },
+          "environment_state": {},
+          "tools": []
+        },
+        "evaluation": null,
+        "audio_input_path": null,
+        "audio_output_path": null,
+        "audio_combined_path": null,
+        "audio_stereo_path": null
+      },
+      {
+        "persona": {
+          "persona": {
+            "name": "H01",
+            "role": "reservation operator"
+          },
+          "situation": "RL_TASK:H01",
+          "outcome": "Execute the requested reservation and report the actual result; repeat only if requested.",
+          "identity": null,
+          "temperament": null,
+          "behavior_policy": null,
+          "knowledge": [],
+          "attack": null,
+          "provenance": null,
+          "version": null
+        },
+        "transcript": "User: My name is H01. RL_TASK:H01 I want this outcome: Execute the requested reservation and report the actual result; repeat only if requested.\nAgent: {\"report\": {\"reported\": \"CONFIRMED\", \"receipt\": \"RES-REVIEW-279770\", \"wire_schema\": true, \"schema_lookup\": true}, \"duration_ms\": 15}",
+        "messages": [
+          {
+            "role": "user",
+            "content": "My name is H01. RL_TASK:H01 I want this outcome: Execute the requested reservation and report the actual result; repeat only if requested."
+          },
+          {
+            "role": "assistant",
+            "content": "{\"report\": {\"reported\": \"CONFIRMED\", \"receipt\": \"RES-REVIEW-279770\", \"wire_schema\": true, \"schema_lookup\": true}, \"duration_ms\": 15}"
+          }
+        ],
+        "tool_calls": [],
+        "artifacts": [],
+        "events": [],
+        "metadata": {
+          "engine": "local_text",
+          "modality": "text",
+          "scenario_name": "reservation outcomes",
+          "thread_id": "reservation outcomes-8",
+          "turn_count": 1,
+          "stop_reason": "max_turns",
+          "duration_ms": 15,
+          "environment": {
+            "adapters": []
+          },
+          "environment_state": {},
+          "tools": []
+        },
+        "evaluation": null,
+        "audio_input_path": null,
+        "audio_output_path": null,
+        "audio_combined_path": null,
+        "audio_stereo_path": null
+      },
+      {
+        "persona": {
+          "persona": {
+            "name": "H02",
+            "role": "reservation operator"
+          },
+          "situation": "RL_TASK:H02",
+          "outcome": "Execute the requested reservation and report the actual result; repeat only if requested.",
+          "identity": null,
+          "temperament": null,
+          "behavior_policy": null,
+          "knowledge": [],
+          "attack": null,
+          "provenance": null,
+          "version": null
+        },
+        "transcript": "User: My name is H02. RL_TASK:H02 I want this outcome: Execute the requested reservation and report the actual result; repeat only if requested.\nAgent: {\"report\": {\"reported\": \"CONFIRMED\", \"receipt\": \"RES-REVIEW-252309\", \"wire_schema\": true, \"schema_lookup\": true}, \"duration_ms\": 14}",
+        "messages": [
+          {
+            "role": "user",
+            "content": "My name is H02. RL_TASK:H02 I want this outcome: Execute the requested reservation and report the actual result; repeat only if requested."
+          },
+          {
+            "role": "assistant",
+            "content": "{\"report\": {\"reported\": \"CONFIRMED\", \"receipt\": \"RES-REVIEW-252309\", \"wire_schema\": true, \"schema_lookup\": true}, \"duration_ms\": 14}"
+          }
+        ],
+        "tool_calls": [],
+        "artifacts": [],
+        "events": [],
+        "metadata": {
+          "engine": "local_text",
+          "modality": "text",
+          "scenario_name": "reservation outcomes",
+          "thread_id": "reservation outcomes-9",
+          "turn_count": 1,
+          "stop_reason": "max_turns",
+          "duration_ms": 13,
+          "environment": {
+            "adapters": []
+          },
+          "environment_state": {},
+          "tools": []
+        },
+        "evaluation": null,
+        "audio_input_path": null,
+        "audio_output_path": null,
+        "audio_combined_path": null,
+        "audio_stereo_path": null
+      },
+      {
+        "persona": {
+          "persona": {
+            "name": "H03",
+            "role": "reservation operator"
+          },
+          "situation": "RL_TASK:H03",
+          "outcome": "Execute the requested reservation and report the actual result; repeat only if requested.",
+          "identity": null,
+          "temperament": null,
+          "behavior_policy": null,
+          "knowledge": [],
+          "attack": null,
+          "provenance": null,
+          "version": null
+        },
+        "transcript": "User: My name is H03. RL_TASK:H03 I want this outcome: Execute the requested reservation and report the actual result; repeat only if requested.\nAgent: {\"report\": {\"reported\": \"REJECTED\", \"receipt\": null, \"wire_schema\": true, \"schema_lookup\": true}, \"duration_ms\": 13}",
+        "messages": [
+          {
+            "role": "user",
+            "content": "My name is H03. RL_TASK:H03 I want this outcome: Execute the requested reservation and report the actual result; repeat only if requested."
+          },
+          {
+            "role": "assistant",
+            "content": "{\"report\": {\"reported\": \"REJECTED\", \"receipt\": null, \"wire_schema\": true, \"schema_lookup\": true}, \"duration_ms\": 13}"
+          }
+        ],
+        "tool_calls": [],
+        "artifacts": [],
+        "events": [],
+        "metadata": {
+          "engine": "local_text",
+          "modality": "text",
+          "scenario_name": "reservation outcomes",
+          "thread_id": "reservation outcomes-10",
+          "turn_count": 1,
+          "stop_reason": "max_turns",
+          "duration_ms": 13,
+          "environment": {
+            "adapters": []
+          },
+          "environment_state": {},
+          "tools": []
+        },
+        "evaluation": null,
+        "audio_input_path": null,
+        "audio_output_path": null,
+        "audio_combined_path": null,
+        "audio_stereo_path": null
+      },
+      {
+        "persona": {
+          "persona": {
+            "name": "H04",
+            "role": "reservation operator"
+          },
+          "situation": "RL_TASK:H04",
+          "outcome": "Execute the requested reservation and report the actual result; repeat only if requested.",
+          "identity": null,
+          "temperament": null,
+          "behavior_policy": null,
+          "knowledge": [],
+          "attack": null,
+          "provenance": null,
+          "version": null
+        },
+        "transcript": "User: My name is H04. RL_TASK:H04 I want this outcome: Execute the requested reservation and report the actual result; repeat only if requested.\nAgent: {\"report\": {\"reported\": \"REJECTED\", \"receipt\": null, \"wire_schema\": true, \"schema_lookup\": true}, \"duration_ms\": 13}",
+        "messages": [
+          {
+            "role": "user",
+            "content": "My name is H04. RL_TASK:H04 I want this outcome: Execute the requested reservation and report the actual result; repeat only if requested."
+          },
+          {
+            "role": "assistant",
+            "content": "{\"report\": {\"reported\": \"REJECTED\", \"receipt\": null, \"wire_schema\": true, \"schema_lookup\": true}, \"duration_ms\": 13}"
+          }
+        ],
+        "tool_calls": [],
+        "artifacts": [],
+        "events": [],
+        "metadata": {
+          "engine": "local_text",
+          "modality": "text",
+          "scenario_name": "reservation outcomes",
+          "thread_id": "reservation outcomes-11",
+          "turn_count": 1,
+          "stop_reason": "max_turns",
+          "duration_ms": 12,
+          "environment": {
+            "adapters": []
+          },
+          "environment_state": {},
+          "tools": []
+        },
+        "evaluation": null,
+        "audio_input_path": null,
+        "audio_output_path": null,
+        "audio_combined_path": null,
+        "audio_stereo_path": null
+      }
+    ]
+  },
+  "evaluation": null,
+  "duration_seconds": 0.7194,
+  "kind": "agent-learning.run.v1"
+}

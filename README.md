@@ -3,6 +3,8 @@
 
 **[Live verification lab](https://mend-verification-production.up.railway.app/)** · **[Recorded hosted evidence](evidence/hosted-verification-20261226.json)**
 
+**Supplementary RL Environment proof (isolated evidence branch):** [72 native simulation episodes, raw results and replay instructions](evidence/rl-challenge/README.md). This evidence uses Future AGI Agent Learning Kit; the submitted main/hosted release is unchanged. The organizer’s new prize guide is still marked draft.
+
 Mend is a working hosted and reproducible local prototype for Future AGI Hacks, Engineering at enterprise scale. It targets a real MCP Python SDK 1.30.0→2.4.1 migration and an authored synthetic order-dispatch HTTP integration. Every attempted repair executes real SDK/client-server or HTTP operations against disposable SQLite state. No real customer orders, payments or deployments occur. The hosted Cloudflare Workers AI model (Llama 3.3 70B JSON mode) or pinned local Qwen model ranks a limited set of four configuration dimensions; Future AGI Agent Learning Kit executes and evaluates candidates and its native AgentOptimizer selects the best calibration candidate. A separate ordinary ledger check agrees with the exact evaluator. A candidate must pass calibration then unseen scenarios; no promotion on failure or interruption. It recommends reviewable adapter settings only, not arbitrary code or a live deployment.
 
 ## Local setup

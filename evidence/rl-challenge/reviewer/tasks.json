@@ -1,0 +1,98 @@
+[
+  {
+    "id": "E01",
+    "difficulty": "easy",
+    "stock": 53862,
+    "quantity": 24828,
+    "order": "REVIEW-542690",
+    "repeat": false
+  },
+  {
+    "id": "E02",
+    "difficulty": "easy",
+    "stock": 80922,
+    "quantity": 11864,
+    "order": "REVIEW-679915",
+    "repeat": false
+  },
+  {
+    "id": "E03",
+    "difficulty": "easy",
+    "stock": 64099,
+    "quantity": 64164,
+    "order": "REVIEW-506249",
+    "repeat": false
+  },
+  {
+    "id": "E04",
+    "difficulty": "easy",
+    "stock": 0,
+    "quantity": 0,
+    "order": "REVIEW-435939",
+    "repeat": false
+  },
+  {
+    "id": "M01",
+    "difficulty": "medium",
+    "stock": 18226,
+    "quantity": 4747,
+    "order": "REVIEW-260586",
+    "repeat": false
+  },
+  {
+    "id": "M02",
+    "difficulty": "medium",
+    "stock": 95555,
+    "quantity": 90064,
+    "order": "REVIEW-235030",
+    "repeat": false
+  },
+  {
+    "id": "M03",
+    "difficulty": "medium",
+    "stock": 98501,
+    "quantity": 98556,
+    "order": "REVIEW-227143",
+    "repeat": false
+  },
+  {
+    "id": "M04",
+    "difficulty": "medium",
+    "stock": 0,
+    "quantity": 0,
+    "order": "REVIEW-048797",
+    "repeat": false
+  },
+  {
+    "id": "H01",
+    "difficulty": "hard",
+    "stock": 82081,
+    "quantity": 4084,
+    "order": "REVIEW-279770",
+    "repeat": true
+  },
+  {
+    "id": "H02",
+    "difficulty": "hard",
+    "stock": 88654,
+    "quantity": 48594,
+    "order": "REVIEW-252309",
+    "repeat": true
+  },
+  {
+    "id": "H03",
+    "difficulty": "hard",
+    "stock": 71329,
+    "quantity": 71346,
+    "order": "REVIEW-988204",
+    "repeat": true
+  },
+  {
+    "id": "H04",
+    "difficulty": "hard",
+    "stock": 0,
+    "quantity": 0,
+    "order": "REVIEW-030967",
+    "repeat": true
+  }
+]
