@@ -5,7 +5,11 @@
 - **Live lab:** https://mend-verification-production.up.railway.app/
 - **Source:** https://github.com/Ifem1/mend
 - **Application revision tested:** 2c4890dfe7fc6b00a05e770c469535817a6ee183
-- **Track:** Engineering at enterprise scale
+- **Problem statement:** Engineering at enterprise scale
+- **Prize track:** Best RL Environment ([official rules](https://spaces.geekroom.co.in/hackathons/future-agi-hacks))
+
+## Best RL Environment verification
+[Native ALK three-agent challenge](evidence/rl-challenge/README.md): 24/24 working, 0/24 inactive, 0/24 cheating across 72 recorded episodes and 62 actual MCP tool calls. The text-only baseline accepted 24/24 cheating attempts. These are scripted local controls, not organizer hidden-agent results. Run `python evidence/rl-challenge/first/verify.py` and `python evidence/rl-challenge/reviewer/verify.py` from the repo, or use the included evidence ZIP. Fresh native runs and reviewer-supplied synthetic tasks are documented there.
 
 ## First two minutes
 1. Open the verification lab → **Real MCP SDK migration**. Real MCP Python SDK 1.30.0 to 2.4.1 changes the client's error, receipt and schema fields. In baseline case C02, the outdated client reports CONFIRMED despite insufficient stock, no receipt and zero reservations.

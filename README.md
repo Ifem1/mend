@@ -1,9 +1,22 @@
 # mend.
 **Repair behavioral regressions in AI tool integrations.** A tool may still return HTTP 200 with the expected schema, while quietly producing the wrong business result. Mend tests the resulting state instead of trusting the response.
 
-**[Live verification lab](https://mend-verification-production.up.railway.app/)** · **[Recorded hosted evidence](evidence/hosted-verification-20261226.json)**
+**[Live verification lab](https://mend-verification-production.up.railway.app/)** · **[Final public demo](https://youtu.be/sVt6ZCojRV8)** · **[Recorded hosted evidence](evidence/hosted-verification-20261226.json)**
 
-**Supplementary RL Environment proof (isolated evidence branch):** [72 native simulation episodes, raw results and replay instructions](evidence/rl-challenge/README.md). This evidence uses Future AGI Agent Learning Kit; the submitted main/hosted release is unchanged. The organizer’s new prize guide is still marked draft.
+## Future AGI Hacks — Best RL Environment
+
+**Problem statement:** Engineering at enterprise scale · **Prize track:** Best RL Environment ([official competition and requirements](https://spaces.geekroom.co.in/hackathons/future-agi-hacks)).
+
+[**RL Environment judging proof — raw evidence, standalone download and fresh-run instructions**](evidence/rl-challenge/README.md). Mend uses Future AGI Agent Learning Kit 0.3.8 and the actual MCP SDK 2.4.1 to score actions, not just plausible reports. Across 24 synthetic tasks spanning easy, medium and hard cases, the scripted working control passed 24/24; inactive and cheating controls each passed 0/24. A text-only baseline accepted all 24 cheating attempts. The 72 recorded native simulation episodes include 62 actual MCP tool calls with independently reconciled state. This is our local judging-style benchmark, not organizer hidden tests or fresh LLM inference.
+
+Judges can verify the recorded proof without credentials or installing SDKs:
+
+```sh
+python evidence/rl-challenge/first/verify.py
+python evidence/rl-challenge/reviewer/verify.py
+```
+
+Each command should report 36 episodes, 31 MCP calls, 12/12 working, 0/12 inactive and 0/12 cheating, and full reconciliation. [Download the standalone evidence](evidence/rl-challenge/download.zip) or use the linked instructions to run fresh tasks with the pinned SDK. The separate hosted application and earlier receipts are unchanged.
 
 Mend is a working hosted and reproducible local prototype for Future AGI Hacks, Engineering at enterprise scale. It targets a real MCP Python SDK 1.30.0→2.4.1 migration and an authored synthetic order-dispatch HTTP integration. Every attempted repair executes real SDK/client-server or HTTP operations against disposable SQLite state. No real customer orders, payments or deployments occur. The hosted Cloudflare Workers AI model (Llama 3.3 70B JSON mode) or pinned local Qwen model ranks a limited set of four configuration dimensions; Future AGI Agent Learning Kit executes and evaluates candidates and its native AgentOptimizer selects the best calibration candidate. A separate ordinary ledger check agrees with the exact evaluator. A candidate must pass calibration then unseen scenarios; no promotion on failure or interruption. It recommends reviewable adapter settings only, not arbitrary code or a live deployment.
 
@@ -50,4 +63,4 @@ The separate hosted unrecoverable provider-fault scenario ended **HOLD**, produc
 
 **Release stress proof:** [results and reproducible checks](TEST_RESULTS.md) · [recorded stress bundle](evidence/stress-proof-20261226.zip).
 
-**Final recording evidence (Dec 26):** [MCP and HOLD manifest](evidence/demo-20261226.json) · [judge walkthrough](JUDGES.md) · [submission copy](SUBMISSION.md). Two fresh hosted browser runs recorded for the private 154-second demo; positive 8/8 + 1/1, 89 independently reconciled records, 23 native spans; negative HOLD, no patch, 32 records, 19 native spans. No external publication or customer adoption claimed.
+**Final recording evidence (Dec 26):** [MCP and HOLD manifest](evidence/demo-20261226.json) · [judge walkthrough](JUDGES.md) · [submission copy](SUBMISSION.md). Two fresh hosted browser runs recorded for the original 154-second review cut; positive 8/8 + 1/1, 89 independently reconciled records, 23 native spans; negative HOLD, no patch, 32 records, 19 native spans. The final public cut is linked above. No customer adoption claimed.

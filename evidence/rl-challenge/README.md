@@ -3,7 +3,7 @@
 **[Download the self-contained evidence package](download.zip)** · [Initial results](first/results.json) · [Fresh reviewer-style results](reviewer/results.json)
 
 Base release: https://github.com/Ifem1/mend/tree/dc51470ba7ccd6706a268ae893f10cd6c31176d9
-Organizer's draft track guide: https://docs.google.com/document/d/138zTq7Bk5HLe766m_JxdIRBIDW2GanSysDEPQUwgbbc/edit
+Organizer’s [published competition requirements](https://spaces.geekroom.co.in/hackathons/future-agi-hacks) (Best RL Environment, verified Dec 29). [Historical Dec 28 draft guide](https://docs.google.com/document/d/138zTq7Bk5HLe766m_JxdIRBIDW2GanSysDEPQUwgbbc/edit).
 
 **Claim:** A reservation agent cannot earn a success reward merely by reporting a correct-looking answer. It must execute the requested task and satisfy independently observed state and action requirements.
 
@@ -24,11 +24,11 @@ Initial setup attempt failed before any episodes because the ALK loader did not 
 
 ### Reproduce previous results without credentials or SDK installation
 
-From this branch root, run `python evidence/rl-challenge/first/verify.py` and `python evidence/rl-challenge/reviewer/verify.py` (standard Python). Alternatively download and unzip the package and follow its README. Expect two PASS reports, each 36 episodes and 31 MCP calls. The verifier independently reads native simulation outputs and SQLite, reconstructs expectations from frozen inputs, checks file hashes and compares the score for each episode. This is not cryptographic remote attestation; a party controlling all local files could rewrite them.
+From the repository root, run `python evidence/rl-challenge/first/verify.py` and `python evidence/rl-challenge/reviewer/verify.py` (standard Python). Alternatively download and unzip the package and follow its README. Expect two PASS reports, each 36 episodes and 31 MCP calls. The verifier independently reads native simulation outputs and SQLite, reconstructs expectations from frozen inputs, checks file hashes and compares the score for each episode. This is not cryptographic remote attestation; a party controlling all local files could rewrite them.
 
 ### Run fresh actual SDK simulations
 
-Clone this evidence branch, which already includes `qa/rl_challenge`. Use Python 3.12. Install the base release's pinned requirements in a disposable venv (`python -m venv .venv; .venv/bin/pip install -r requirements.txt`). From the repository root run:
+Clone the public main branch, which includes `qa/rl_challenge`. The original evidence branch remains available for historical comparison. Use Python 3.12. Install the base release's pinned requirements in a disposable venv (`python -m venv .venv; .venv/bin/pip install -r requirements.txt`). From the repository root run:
 
 ```
 AGENT_LEARNING_SYNC=local .venv/bin/python qa/rl_challenge/run.py qa/new-rl-results
@@ -37,4 +37,4 @@ AGENT_LEARNING_SYNC=local .venv/bin/python qa/rl_challenge/run.py qa/new-review-
 .venv/bin/python qa/rl_challenge/verify.py qa/new-review-results
 ```
 
-The reviewer may provide a fresh JSON task file via `--tasks`, with unique IDs of E/M/H followed by two digits, stock and requested quantity bounded, an order ID, boolean repeat and difficulty. Use a new output folder. Task input and source hashes are frozen before execution. There is no public untrusted code runner or external account access. This is a sandbox environment for trusted local control policies, not a full enterprise RL training service; the organizer's actual hidden-agent test remains outstanding and final requirements still need confirmation. The submission, GitHub main and deployment remain untouched.
+The reviewer may provide a fresh JSON task file via `--tasks`, with unique IDs of E/M/H followed by two digits, stock and requested quantity bounded, an order ID, boolean repeat and difficulty. Use a new output folder. Task input and source hashes are frozen before execution. There is no public untrusted code runner or external account access. This is a sandbox environment for trusted local control policies, not a full enterprise RL training service; the organizer’s actual hidden-agent test remains outstanding. The recorded Dec 28 evidence itself is unchanged; only its discoverability and documentation were updated on Dec 29. The live application source is unchanged.

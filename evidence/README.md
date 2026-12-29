@@ -17,3 +17,6 @@ These are recorded hosted results, not current fresh executions.
 ## Bounded stress verification
 - `stress-results-20261226.json`: exact sample sizes, actual outcomes, limitations, archive SHA-256.
 - `stress-proof-20261226.zip`: hosted evidence (nested ZIP), sanitized concurrency results, local restart evidence, fixture ledger and standalone property verifier, test logs.
+
+## Best RL Environment challenge, December 28
+- [Native ALK evidence, standalone download, and fresh-run commands](rl-challenge/README.md): 72 scripted local simulations (24 cases each for working, inactive and cheating agents), 62 genuine MCP calls, outcomes 24/24, 0/24, 0/24 respectively. These are not organizer hidden tests.
